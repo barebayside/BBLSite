@@ -1,9 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
   <!-- Zoho PageSense (smart code) -->
   <script id="pagesenseCode">!function(){var e="1.0",t=document,a=window,n="zps-page-screen",r=t.head||t.getElementsByTagName("head")[0],i=t.getElementById("pagesenseCode");if(!t.getElementById(n)){var o=t.createElement("style");o.type="text/css",o.id=n;var s="body { background: transparent !important; opacity: 0 !important; visibility: hidden !important; } html { opacity: 0 !important; visibility: hidden !important; }";o.styleSheet?o.styleSheet.cssText=s:o.appendChild(t.createTextNode(s)),r.firstChild?r.insertBefore(o,r.firstChild):r.appendChild(o),a._ps_conf={};var c={addScript:function(e){try{var n=t.createElement("script");if(n.type="text/javascript",n.async=!0,e.src?n.src=e.src:e.text&&(void 0!==n.text?n.text=e.text:n.appendChild(t.createTextNode(e.text))),i&&i.getAttribute){var o=i.getAttribute("nonce");o&&n.setAttribute("nonce",o)}n.onload=n.onreadystatechange=function(){this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState||(n.onload=n.onreadystatechange=null,a._ps_conf&&a._ps_conf.pauseRenderForManualActivation?clearTimeout(d):c.revealPage())},n.onerror=function(){c.revealPage()},r.appendChild(n)}catch(e){throw c.revealPage(),e}},revealPage:function(){var e=t.getElementById(n);e&&e.parentNode&&e.parentNode.removeChild(e)}},d=setTimeout((function(){c.revealPage()}),1e4),p=c.revealPage;c.revealPage=function(){clearTimeout(d),p()};try{a._ps_conf&&a._ps_conf.pauseRenderForManualActivation&&(a.pagesense=a.pagesense||[],a.pagesense.push=function(e){e&&"activate"==e[0]&&c&&c.revealPage()}),a._ps_conf?a._ps_conf.version=e:a._ps_conf={version:e},c.addScript({src:"https://cdn-au.pagesense.io/js/yourrentalhomefinders/14574dedc7ea4fed9f16b7fea65d59f6.js"})}catch(e){c.revealPage()}}}();</script>
   <!-- Zoho Marketing Automation website tracking (ZMA 2.0 → Settings → Marketing channels → Web). Runs beside the BBL PageSense code above; TRIAL on this page only, 2026-09-28. -->
@@ -15,10 +11,6 @@
   <meta name="bbl-asset-code" content="BBL-AWR-COMP-1.0A_WEB_LP">
   <!-- Stamps LP_Asset_Code + LP_Variant into the form → CRM Lead (page/variant attribution). -->
   <script defer src="/js/bbl-attribution.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/redesign.css?v=51">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -34,303 +26,229 @@
   <meta name="twitter:description" content="Name one competitor and your suburb. We score the channels you can act on first and email you a plain-English snapshot — free, no card required.">
   <meta name="twitter:image" content="https://barebaysidelabs.com/assets/images/og-default.jpg">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Competitor Intelligence Report","description":"Comprehensive competitive analysis for local businesses covering Google reviews, ads, social media, SEO, and service comparison.","brand":{"@type":"Organization","name":"Bare Bayside Labs","url":"https://barebaysidelabs.com"},"offers":[{"@type":"Offer","name":"Free Snapshot","price":"0","priceCurrency":"AUD","description":"1 competitor scored across 3 channels plus one fix worked through in full"},{"@type":"Offer","name":"Competitor Intelligence Report","price":"747","priceCurrency":"AUD","description":"5 competitors, 9-section deep analysis"}],"url":"https://barebaysidelabs.com/pages/competitor-intel/"}</script>
-</head>
-<body>
-<div class="grain"></div>
 
-<!-- NAV -->
-<nav class="nav">
-  <div class="nav-pill">
-    <a href="/" class="brand" aria-label="Bare Bayside Labs home"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/pages/services/">Services</a>
-      <a href="/pages/how-it-works/">How it works</a>
-      <a href="/pages/results/">Results</a>
-      <a href="/pages/about/">About</a>
-      <a href="/pages/blog/">Blog</a>
-      <a href="/pages/faq/">FAQ</a>
-      <a href="https://account.barebaysidelabs.com/">Account</a>
-      <a href="#snapshot" class="nav-cta">Free snapshot</a>
+
+<link rel="stylesheet" href="/assets/newlook/fonts/bbl-display.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#060B16;--black:#03060C;--gold:#FFB62D;--green:#39FF14;--body:#E8EEF6;--muted:#A9B6C8;--glass:rgba(10,20,34,.62);--edge:rgba(140,220,255,.2)}
+*{box-sizing:border-box}
+html,body{margin:0;color:#fff;font:17px/1.65 'Red Hat Text',system-ui,sans-serif;overflow-x:clip;
+  background:radial-gradient(1200px 700px at 85% 20%,rgba(255,182,45,.07),transparent 60%),radial-gradient(900px 600px at 10% 70%,rgba(56,189,248,.06),transparent 60%),var(--night)}
+a{color:inherit}
+h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;margin:0;line-height:1.14}
+.nav{position:fixed;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:26px;padding:16px clamp(16px,4vw,56px)}
+.nav::before{content:"";position:absolute;inset:0 0 -34px 0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:linear-gradient(180deg,rgba(6,11,22,.7) 0%,rgba(6,11,22,.38) 55%,rgba(6,11,22,0) 100%);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  -webkit-mask-image:linear-gradient(180deg,#000 45%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent)}
+.nav.solid::before{opacity:1}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'BBL Display','Red Hat Display',sans-serif;font-size:17px;letter-spacing:.04em}
+.brand img{width:34px;height:34px;object-fit:contain}
+.brand b{font-weight:500;color:var(--gold)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;align-items:center}
+.links a{color:var(--body);text-decoration:none}.links a.on,.links a:hover{color:#fff}
+.links .cta{background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:9px 16px;box-shadow:0 0 22px rgba(255,182,45,.4)}
+.btn{display:inline-block;background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:13px 22px;text-decoration:none;box-shadow:0 0 28px rgba(255,182,45,.45)}
+.lnk{font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.wrap{width:min(1180px,calc(100vw - 48px));margin:0 auto}
+.kicker{font-size:14px;color:var(--gold)}
+/* the header: the title ON the picture; the picture fades into the page below */
+.cover{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--night) 0%,rgba(6,11,22,.82) 22%,rgba(6,11,22,.25) 55%,rgba(6,11,22,.05) 75%),
+  linear-gradient(90deg,rgba(6,11,22,.75) 0%,rgba(6,11,22,.25) 45%,rgba(6,11,22,0) 70%)}
+.cover .wrap{position:relative;z-index:2;padding:0 0 64px}
+.cover h1{font-size:clamp(36px,4.6vw,64px);max-width:900px;text-shadow:0 2px 24px rgba(0,0,0,.8),0 0 30px rgba(255,190,80,.25)}
+.cover .meta{margin-top:18px;color:var(--body);font-size:15px;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.cover .meta b{color:var(--gold);font-weight:500}
+.cover .stand{max-width:640px;margin-top:16px;font-size:19px;color:var(--body);text-shadow:0 1px 10px rgba(0,0,0,.9)}
+/* Edward 2026-12-18: "the account should be like… sign in… So we can have a sign in button". The customer member
+   zone (account.barebaysidelabs.com): a quiet outlined button beside the gold Free snapshot */
+.links .signin{border:1px solid rgba(255,255,255,.38);border-radius:10px;padding:8px 15px}
+.links .signin:hover{border-color:var(--gold);color:var(--gold)}
+.footer{margin-top:90px;padding:60px clamp(16px,4vw,56px) 34px;background:linear-gradient(180deg,rgba(3,6,12,0),var(--black) 40%)}
+.footer .bottom{max-width:1180px;margin:0 auto;padding-top:18px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}
+@media (max-width:900px){.links{display:none}}
+@media (max-width:760px){.cover{min-height:78vh}.cover .wrap{padding-bottom:40px}.wrap{width:calc(100vw - 32px)}}
+
+:root{--green:#34D399;--greenlt:#6EE7B7}
+.links .signin{border:1px solid rgba(255,255,255,.38);border-radius:10px;padding:8px 15px}
+.links .signin:hover{border-color:var(--gold);color:var(--gold)}
+.kicker{color:var(--green)}
+h2{font-size:clamp(30px,3vw,44px)}
+.band{position:relative;padding:96px 0;scroll-margin-top:70px}
+.sub{color:var(--muted);max-width:640px;margin:12px 0 0;font-size:18px}
+/* 1 top: mirrored from the A$747 page. The microscope glows on the left; the words sit on the right */
+.top{padding:150px 0 90px}
+.top .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.top h1.title{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:500;font-size:clamp(44px,4.7vw,74px);line-height:1.02;letter-spacing:-.02em;color:var(--greenlt);margin:0;text-shadow:0 4px 30px rgba(0,0,0,.8)}
+.top h1.title span{display:block;white-space:nowrap}
+.tagline{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;font-size:clamp(24px,2.3vw,34px);line-height:1.25;color:#d3f7e8;margin:20px 0 0;max-width:24ch;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.85)}
+.lead{font-size:20px;line-height:1.65;color:var(--body);margin:20px 0 0;max-width:36ch;text-shadow:0 2px 18px rgba(0,0,0,.85)}
+.buy{margin-top:30px;padding:24px 26px;border-color:rgba(255,182,45,.45);background:rgba(28,22,10,.6);max-width:520px}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.price b{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;font-size:54px;line-height:1;color:var(--gold);text-shadow:0 0 24px rgba(255,182,45,.45)}
+.price span{color:var(--body);font-size:17px}
+.buy .btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+.buy .fine{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:14px;color:var(--muted)}
+.buy .alt{margin:12px 0 0;font-size:15px;color:var(--muted)}.buy .alt a{color:#fff}
+/* 2 what's inside (green glow) */
+.inside-band{background:radial-gradient(1100px 560px at 50% 52%,rgba(52,211,153,.11),rgba(52,211,153,.03) 55%,transparent 78%)}
+.inside{display:grid;grid-template-columns:1.3fr 1fr;gap:34px;margin-top:34px;align-items:start}
+.list{display:grid;gap:12px}
+.in{display:flex;gap:16px;padding:18px 20px;border-radius:14px;background:rgba(6,11,22,.6);border:1px solid rgba(255,255,255,.1)}
+.in .n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--green);color:var(--green);font-weight:700}
+.in b{display:block;color:#fff;font-weight:500;font-size:19px}.in p{margin:4px 0 0;color:var(--body);font-size:16px;line-height:1.55}
+.in:nth-child(n+4){border-color:rgba(52,211,153,.35)}
+.locked{padding:24px 26px;border-radius:16px;background:rgba(6,11,22,.6);border:1px solid rgba(96,165,250,.35)}
+.locked h3{font-size:21px;margin:0 0 6px}.locked p{margin:0 0 12px;color:var(--muted);font-size:15.5px}
+.locked ul{margin:0 0 18px;padding-left:18px;color:var(--body);line-height:1.9;font-size:16px}
+.locked a{color:#8cc4ff}
+.vid{position:relative;display:block;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid rgba(52,211,153,.35);margin-top:18px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,11,22,.9) 0%,rgba(6,11,22,.2) 60%)}
+.vid .play{position:absolute;z-index:2;left:50%;top:42%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,182,45,.95);box-shadow:0 0 30px rgba(255,182,45,.5)}
+.vid .play::after{content:"";position:absolute;left:25px;top:19px;border-left:20px solid #120C02;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.vid .vlab{position:absolute;z-index:2;left:18px;bottom:14px;color:var(--body);font-size:14px}.vid .vlab b{display:block;color:#fff;font-weight:500;font-size:17px}
+.vid .ph{position:absolute;z-index:2;right:12px;top:12px;font-size:12px;font-weight:700;color:#120C02;background:#A9B6C8;border-radius:6px;padding:3px 8px}
+/* 3 how it works */
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+.steps::before{content:"";position:absolute;left:17px;right:17%;top:17px;height:2px;background:linear-gradient(90deg,var(--green),var(--gold));box-shadow:0 0 12px rgba(52,211,153,.5)}
+.step{position:relative;text-shadow:0 2px 18px rgba(0,0,0,.85)}.step .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--green);color:var(--green);font-weight:700;background:var(--night)}
+.step h3{font-size:23px;margin:18px 0 8px}.step p{margin:0;color:var(--body);font-size:16.5px;line-height:1.6;max-width:30ch}
+/* 4 snapshot or report */
+.ways-band{background:radial-gradient(800px 420px at 70% 55%,rgba(255,182,45,.10),transparent 70%)}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px;align-items:stretch;max-width:980px}
+.way{padding:28px 28px 26px;border-radius:16px;background:rgba(10,20,34,.6);border:1px solid rgba(255,255,255,.12)}
+.way h3{font-size:26px}.way .cost{margin:6px 0 14px;color:var(--muted);font-size:16px}
+.way ul{margin:0 0 20px;padding-left:18px;color:var(--body);line-height:1.85;font-size:16.5px}
+.way.us{border-color:rgba(52,211,153,.6);box-shadow:0 0 60px rgba(52,211,153,.14)}.way.us .cost{color:var(--green)}
+.way.rep{border-color:rgba(96,165,250,.45)}.way.rep .cost{color:#8cc4ff}
+.way .btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+/* 5 questions + close */
+.faq{max-width:860px;margin:0 auto;padding:40px 46px 28px}
+.faqhead{text-align:center;margin-bottom:26px}.faqhead p{margin:10px 0 0;font-size:19px;color:var(--muted)}
+.qa{border-top:1px solid rgba(255,255,255,.1)}
+.qa summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;position:relative;font-size:19px;font-weight:500;color:var(--gold)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:26px;color:var(--gold);transition:transform .25s}
+.qa[open] summary::after{transform:rotate(45deg)}
+.qa p{margin:0 0 22px;font-size:17.5px;line-height:1.7;color:#fff;max-width:700px}
+.closeband{background:radial-gradient(900px 420px at 50% 55%,rgba(52,211,153,.12),rgba(52,211,153,.03) 60%,transparent 80%);text-align:center}
+.closeband h2{margin:8px 0 10px;text-shadow:0 2px 18px rgba(0,0,0,.85)}.closeband p{color:var(--body);margin:0 0 26px;font-size:19px}
+.closeband .acts{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap}.closeband .btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+.band h2,.band .sub{text-shadow:0 2px 18px rgba(0,0,0,.85)}
+/* the bar that floats with you, as on the A$747 page */
+.float{position:fixed;right:24px;bottom:22px;z-index:8;display:flex;align-items:center;gap:16px;padding:10px 10px 10px 20px;border-radius:14px;background:rgba(20,16,8,.94);
+  border:1px solid rgba(255,182,45,.5);box-shadow:0 16px 50px rgba(0,0,0,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .35s,transform .35s}
+.float.show{opacity:1;transform:none;pointer-events:auto}
+.float b{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;font-size:30px;line-height:1;color:var(--gold)}
+.float span{font-size:14px;color:var(--body);line-height:1.3}.float .btn{padding:11px 18px;font:inherit;font-weight:700;border:0;cursor:pointer}
+/* the 3-step form, in the dark look */
+.snap{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:16px}
+.snap.open{display:flex}
+.snap .back{position:absolute;inset:0;background:rgba(3,6,12,.7);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.snap .card{position:relative;width:100%;max-width:500px;max-height:92vh;overflow-y:auto;padding:30px 28px 26px;border-radius:18px;background:#0a1220;border:1px solid rgba(52,211,153,.45);box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 60px rgba(52,211,153,.12)}
+.snap .x{position:absolute;top:10px;right:12px;width:38px;height:38px;border:0;background:transparent;color:var(--muted);font-size:28px;cursor:pointer;border-radius:8px}
+.dots{display:flex;gap:8px;justify-content:center;margin-bottom:22px}.dots i{width:34px;height:5px;border-radius:3px;background:rgba(255,255,255,.14)}.dots i.on{background:var(--green)}
+.st{display:none}.st.on{display:block}
+.st h3{font-size:26px;margin:0 0 4px;color:var(--greenlt)}.st .s{color:var(--muted);font-size:15px;margin:0 0 18px}
+.fld{width:100%;padding:13px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#fff;font:inherit;font-size:16px;margin-bottom:10px}
+.fld:focus{outline:none;border-color:var(--green)}select.fld option{color:#000}
+.lbl{display:block;font-weight:500;color:#fff;font-size:15px;margin:4px 0 6px}
+.two{display:flex;gap:10px}.two .fld{min-width:0}
+.navs{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px}
+.navs .btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+.prev{background:transparent;border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:10px;padding:12px 18px;font:inherit;cursor:pointer}
+.done{display:none;text-align:center;padding:10px 4px}.done h3{font-size:30px;color:var(--greenlt);margin:0 0 8px}.done p{color:var(--body);margin:0 0 18px}
+.note{font-size:12.5px;color:var(--muted);margin:14px 0 0}
+/* its own living background: the microscope, LEFT third; overlay clear on it, dark at the edges */
+.stage{position:fixed;inset:0;z-index:0;overflow:hidden;background:#000}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%;filter:brightness(1.15)}
+.stage .shade{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 30% 42% at 26% 50%,rgba(3,6,12,0) 0%,rgba(3,6,12,0) 50%,rgba(3,6,12,.42) 80%,rgba(3,6,12,.8) 100%)}
+header.top,section.band,.footer{position:relative;z-index:1}
+@media (max-width:1050px){.top .wrap,.inside{grid-template-columns:1fr}.top .wrap>div:first-child{display:none}.ways{grid-template-columns:1fr}}
+@media (max-width:760px){.stage video{object-position:24% 50%}.stage .shade{background:radial-gradient(ellipse 55% 30% at 40% 42%,rgba(3,6,12,.4) 0%,rgba(3,6,12,.8) 100%)}
+  .top{padding:110px 0 64px}.band{padding:70px 0}.steps{grid-template-columns:1fr}.steps::before{display:none}
+  .faq{padding:28px 20px 16px}.qa summary{font-size:17.5px;padding:18px 34px 18px 0}.buy{padding:22px 20px}.price b{font-size:46px}
+  .float{left:0;right:0;bottom:0;border-radius:14px 14px 0 0;justify-content:space-between}.float span{display:none}.snap .card{padding:26px 18px 20px}}
+</style>
+<style>.nlfoot{position:relative;z-index:1;margin-top:60px;padding:46px clamp(16px,4vw,56px) 30px;background:linear-gradient(180deg,rgba(3,6,12,0),#03060C 40%)}.nlfoot .fnav{max-width:1180px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:10px 24px}.nlfoot .fnav a{color:#A9B6C8;text-decoration:none;font-size:15px}.nlfoot .fnav a:hover{color:#FFB62D}.nlfoot .fb{max-width:1180px;margin:0 auto;padding-top:16px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}</style></head><body>
+<div class="stage" aria-hidden="true"><video id="bg" muted loop playsinline autoplay preload="auto" poster="/assets/newlook/discover-bg/discover-scope-poster.jpg"></video><div class="shade"></div></div>
+<nav class="nav"><a class="brand" href="/"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a><div class="links"><a href="/">Home</a><a href="/pages/services/" class="on">Services</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/">Blog</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/" class="signin">Sign in</a><a href="/pages/competitor-intel/#snapshot" class="cta">Free snapshot</a></div></nav>
+
+<header class="top"><div class="wrap">
+  
+  <div aria-hidden="true"></div>
+  <div>
+    <h1 class="title"><span>The Free</span><span>Snapshot</span></h1>
+    <p class="tagline">See where one rival is beating you.</p>
+    <p class="lead">Name one rival. We score them on the three channels you can act on first, and work one fix through in full. In plain English, in your inbox within 24 to 48 hours.</p>
+    <div class="glass buy">
+      <div class="price"><b>Free</b><span>no card, no call</span></div>
+      <a class="btn" href="#snapshot">Get my free snapshot</a>
+      <div class="fine"><span>About 2 minutes</span><span>1 rival</span><span>24 to 48 hours</span></div>
+      <p class="alt">Want all five rivals? <a href="/pages/products/competitor-intel-report/">See the competitor report</a>.</p>
     </div>
-    <button class="burger" onclick="document.querySelector('.mobile').classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
-</nav>
-<div class="mobile">
-  <a href="/" onclick="this.parentElement.classList.remove('open')">Home</a>
-  <a href="/pages/services/" onclick="this.parentElement.classList.remove('open')">Services</a>
-  <a href="/pages/how-it-works/" onclick="this.parentElement.classList.remove('open')">How it works</a>
-  <a href="/pages/results/" onclick="this.parentElement.classList.remove('open')">Results</a>
-  <a href="/pages/about/" onclick="this.parentElement.classList.remove('open')">About</a>
-  <a href="/pages/blog/" onclick="this.parentElement.classList.remove('open')">Blog</a>
-  <a href="/pages/faq/" onclick="this.parentElement.classList.remove('open')">FAQ</a>
-  <a href="https://account.barebaysidelabs.com/">Account</a>
-  <a href="#snapshot" class="cta-m" onclick="this.parentElement.classList.remove('open')">Get your free snapshot</a>
-</div>
+</div></header>
 
-<!-- HERO -->
-<header class="hero hero-bg">
-  <div class="hero-media">
-    <img src="/assets/images/hero-guesswork-to-evidence.jpg" alt="See where you stand against a rival" fetchpriority="high">
-  </div>
-  <div class="wrap hero-grid">
+<section class="band inside-band" id="inside"><div class="wrap">
+  <span class="kicker">What's in it</span>
+  <h2>Three channels. One fix, in full.</h2>
+  <p class="sub">The same scoring as our A$747 report, pointed at the one rival you name.</p>
+  <div class="inside">
+    <div class="list"><div class="in"><span class="n">1</span><div><b>Getting found</b><p>Who ranks for the searches that used to send you leads, and where you sit on the map.</p></div></div><div class="in"><span class="n">2</span><div><b>Their paid ads</b><p>The Meta and Google ads they're running right now, and what each one is trying to do.</p></div></div><div class="in"><span class="n">3</span><div><b>Reviews and reputation</b><p>Ratings, how many, and how often they reply. Them against you.</p></div></div><div class="in"><span class="n">4</span><div><b>Your health score</b><p>One number out of 100, built only from the three channels above.</p></div></div><div class="in"><span class="n">5</span><div><b>One fix, in full</b><p>Your weakest of the three: the move to make, how to do it, and the guide. Not a hint.</p></div></div></div>
     <div>
-      <span class="eyebrow reveal"><span class="dot"></span>Free snapshot · 1 named rival · 24–48 hours · $0</span>
-      <h1 class="display reveal d1">
-        <span class="ev">See exactly where</span>
-        <span class="ev">a rival is beating you.</span>
-        <span class="lab-line">Free, in 48 hours.</span>
-      </h1>
-      <p class="hero-sub reveal d2">The same engine behind our $747 report — pointed at the one rival you name. We score the channels you can act on first and email you a plain-English snapshot. <span style="color:#fff">It's the full report on <s style="color:#8FA0BC">5 rivals</s> one — a taste of what you'd get.</span></p>
-      <div class="hero-cta reveal d2">
-        <a href="#snapshot" class="btn btn-accent">Get my free snapshot
-          <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-        <a href="/pages/products/competitor-intel-report/" class="btn btn-ghost">Or see the full report</a>
-      </div>
-      <div class="hero-trust reveal d3">
-        <span class="gp"><b>No card.</b> No call. Delivered in 24–48 hours.</span>
-      </div>
-    </div>
-
-    <div class="hero-box reveal d2">
-      <div class="hb-top">
-        <div>
-          <div class="hb-label">Free snapshot · 1 competitor</div>
-          <div class="hb-score">6.4<small>/10</small></div>
-        </div>
-        <div class="hb-live">Sample</div>
-      </div>
-      <div class="hb-row"><div class="rl"><span>Reviews &amp; reputation</span><span>Strong</span></div><div class="hb-bar"><i style="width:78%"></i></div></div>
-      <div class="hb-row"><div class="rl"><span>Getting found</span><span>Average</span></div><div class="hb-bar"><i style="width:52%"></i></div></div>
-      <div class="hb-row"><div class="rl"><span>Their paid ads</span><span>Weak — your opening</span></div><div class="hb-bar"><i style="width:31%"></i></div></div>
-      <div class="hb-foot">3 channels scored · one fix, in full</div>
+      <div class="locked"><h3>In the full report</h3><p>The snapshot names these; the A$747 report opens them.</p><ul><li>Services and pricing</li><li>Social media</li><li>AI search</li><li>Booking and enquiry friction</li></ul><a href="/pages/products/competitor-intel-report/">See the competitor report</a></div>
+      
+      
     </div>
   </div>
-  <a href="#problem" class="scrollcue" aria-label="Scroll down">
-    <span class="sc-label">Why it matters</span>
-    <span class="sc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
-  </a>
-</header>
+</div></section>
 
-<!-- PROOF STRIP -->
-<section class="section-sm">
-  <div class="wrap">
-    <div class="pdp-proof reveal" style="--accent:var(--emerald)">
-      <div><div class="pn">1</div><div class="pl">Rival you name</div></div>
-      <div><div class="pn">3</div><div class="pl">Channels scored</div></div>
-      <div><div class="pn">48h</div><div class="pl">To your inbox</div></div>
-      <div><div class="pn">$0</div><div class="pl">No card required</div></div>
-    </div>
+<section class="band"><div class="wrap">
+  <span class="kicker">How it works</span>
+  <h2>Two minutes from you. Two days from us.</h2>
+  <div class="steps"><div class="step"><span class="n">1</span><h3>Name one rival</h3><p>Your business, what you do, where you work, and the rival to check. About 2 minutes.</p></div><div class="step"><span class="n">2</span><h3>We do the research</h3><p>We score what's publicly visible on the three channels. Real data, not guesses.</p></div><div class="step"><span class="n">3</span><h3>You get the snapshot</h3><p>Where you stand and the gaps to take, in plain English, within 24 to 48 hours.</p></div></div>
+</div></section>
+
+<section class="band ways-band"><div class="wrap">
+  <span class="kicker">Snapshot or report</span>
+  <h2>Start free. Go deeper when you want to.</h2>
+  <div class="ways">
+    <div class="way us"><h3>Free snapshot</h3><p class="cost">Free · 1 rival · 24 to 48 hours</p><ul><li>1 rival you name</li><li>3 channels: getting found, their paid ads, reviews</li><li>Your health score</li><li>One fix worked through in full</li></ul><a class="btn" href="#snapshot">Get my free snapshot</a></div>
+    <div class="way rep"><h3>The competitor report</h3><p class="cost">A$747 · 5 rivals · within 3 days</p><ul><li>5 rivals, all 8 channels</li><li>Every finding worked through</li><li>A ranked plan: what to do first</li><li>Yours to keep</li></ul><a class="lnk" href="/pages/products/competitor-intel-report/">See the competitor report</a></div>
   </div>
-</section>
+</div></section>
 
-<!-- PROBLEM -->
-<section class="section band-dark" id="problem">
-  <div class="wrap problem" style="grid-template-columns:1fr">
-    <div class="copy" style="max-width:none">
-      <span class="eyebrow gold reveal"><span class="dot"></span>The problem</span>
-      <h2 class="display reveal d1" style="margin-top:18px;max-width:820px">
-        <span class="ev">A rival is quietly eating</span>
-        <span class="ev">your market — and you <em>can't see how.</em></span>
-      </h2>
-      <p class="lead reveal d2" style="max-width:680px">No dramatic drop. Just fewer enquiries than last quarter. Meanwhile someone down the road is outranking you, out-reviewing you, and running ads you've never seen. The free snapshot shows you exactly where.</p>
-    </div>
-    <div class="reveal d2" style="margin-top:30px;display:grid;gap:11px;max-width:760px">
-      <div class="pdp-fear"><span class="t">They have <b>3× your Google reviews</b> and reply to every one. You don't.</span></div>
-      <div class="pdp-fear"><span class="t">They're <b>running ads you've never seen</b> — on Facebook, Instagram and Google.</span></div>
-      <div class="pdp-fear"><span class="t">They <b>rank higher than you</b> for every search term that matters.</span></div>
-    </div>
-  </div>
-</section>
+<section class="band"><div class="wrap">
+  <div class="glass faq"><div class="faqhead"><h2>Questions</h2><p>Before you start.</p></div><details class="qa"><summary>Is it really free?</summary><p>Yes. No card and no call. You fill in the form, and the snapshot lands in your inbox.</p></details><details class="qa"><summary>What if I don't know which rival to name?</summary><p>Leave it blank and we pick your closest one.</p></details><details class="qa"><summary>How long does it take?</summary><p>About 2 minutes to fill in. The snapshot arrives within 24 to 48 hours.</p></details><details class="qa"><summary>What's the difference from the A$747 report?</summary><p>The snapshot runs the same scoring on one rival and three channels, with one fix worked through. The report does five rivals on all eight channels, with every finding worked through and a ranked plan.</p></details></div>
+</div></section>
 
-<!-- MAIN -->
-<main class="pdp pdp-layout">
-
-  <section class="pdp-main">
-
-    <h2 style="margin-top:0">The same report — just on one rival.</h2>
-    <p class="pdp-lead">Our $747 Competitor Intelligence Report scores five competitors across eight channels and turns it into a nine-part plan. Your free snapshot runs the same engine on the one rival you pick — so you see exactly what you'd get before you spend a cent.</p>
-
-    <h2 id="whats-inside">What's in your free snapshot</h2>
-    <p class="pdp-note">Your named rival, scored across the three channels you can act on first — plus one fix worked through end to end.</p>
-    <ul class="pdp-gets reveal">
-      <li><span class="n">1</span><div><b>Getting found.</b><p>Who ranks for the searches that used to send you leads, and where you sit on the map.</p></div></li>
-      <li><span class="n">2</span><div><b>Their paid ads.</b><p>The Meta &amp; Google ads they're running right now — and what each one is trying to do.</p></div></li>
-      <li><span class="n">3</span><div><b>Reviews &amp; reputation.</b><p>Ratings, volume and reply rate — them vs you.</p></div></li>
-      <li><span class="n">4</span><div><b>Your competitive health score.</b><p>One number out of 100, built only from the three channels above.</p></div></li>
-      <li><span class="n">5</span><div><b>One fix, in full.</b><p>Your weakest of the three, with the exact move to make, how to do it, and the guide — not a hint.</p></div></li>
-    </ul>
-
-    <p class="pdp-note" style="margin-top:34px;font-style:normal;color:var(--ink);font-weight:600">Unlocked in the full report:</p>
-    <ul class="pdp-gets reveal">
-      <li class="locked"><span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><b><s>Services &amp; pricing.</s> <span class="lock-pill">Full report</span></b><p>What they offer that you don't, and how your prices read against theirs.</p></div></li>
-      <li class="locked"><span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><b><s>Social media.</s> <span class="lock-pill">Full report</span></b><p>Posting cadence, engagement and what's working.</p></div></li>
-      <li class="locked"><span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><b><s>AI search.</s> <span class="lock-pill">Full report</span></b><p>Whether they show up in ChatGPT and Google's AI answers.</p></div></li>
-      <li class="locked"><span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><b><s>Booking &amp; enquiry friction.</s> <span class="lock-pill">Full report</span></b><p>How easy they make it to buy compared with you.</p></div></li>
-    </ul>
-
-    <h2 style="margin-top:60px">Watch me walk through it</h2>
-    <p class="pdp-note">A quick tour of exactly what lands in your inbox — section by section.</p>
-    <div class="introvid reveal" role="button" tabindex="0" aria-label="Play the walkthrough video" style="margin-bottom:10px">
-      <div class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-      <div class="vlabel">Walkthrough · coming soon</div>
-    </div>
-
-    <h2>What it looks like</h2>
-    <p class="pdp-note">Illustrative preview — your snapshot is built on the rival you name.</p>
-    <div class="pdp-peeks reveal">
-      <div class="peek">
-        <span class="peek-tag">Free snapshot · your rival</span>
-        <div class="peek-top">
-          <div class="pt-name">Rival Co.</div>
-          <div class="pt-score"><b>64</b><span>/100 health</span></div>
-        </div>
-        <div class="peek-row"><span class="rk">Reputation</span><span class="rb"><i style="width:78%"></i></span><span class="rv">78</span></div>
-        <div class="peek-row"><span class="rk">Getting found</span><span class="rb"><i style="width:52%"></i></span><span class="rv">52</span></div>
-        <div class="peek-row"><span class="rk">Paid ads</span><span class="rb"><i style="width:31%"></i></span><span class="rv">31</span></div>
-        <div class="peek-foot">3 channels scored · your worked fix below</div>
-      </div>
-      <div class="peek">
-        <span class="peek-tag">Your worked fix</span>
-        <div class="peek-top">
-          <div class="pt-name">Where to start</div>
-          <div class="pt-score"><b>1</b><span>fix, in full</span></div>
-        </div>
-        <div class="peek-row"><span class="rk">What to do</span><span class="rb"><i style="width:92%"></i></span><span class="rv">Step 1</span></div>
-        <div class="peek-row"><span class="rk">How to do it</span><span class="rb"><i style="width:64%"></i></span><span class="rv">Step 2</span></div>
-        <div class="peek-row"><span class="rk">The guide</span><span class="rb"><i style="width:40%"></i></span><span class="rv">Step 3</span></div>
-        <div class="peek-foot">Plain English — the whole move, not a teaser</div>
-      </div>
-    </div>
-
-    <h2>Free snapshot vs the full report</h2>
-    <div class="tiers two reveal" style="--accent:#0E9C6E;--accent-tint:rgba(14,156,110,.08);--accent-line:rgba(14,156,110,.25)">
-      <div class="tier">
-        <h4>Free Snapshot</h4>
-        <div class="tier-tagline">1 rival · 24–48 hours</div>
-        <div class="price">$0</div>
-        <ul>
-          <li>1 competitor you name</li>
-          <li>3 channels scored: getting found, their paid ads, reputation</li>
-          <li>Your competitive health score</li>
-          <li>One fix worked through in full</li>
-          <li>A named list of what the full report opens</li>
-        </ul>
-        <a href="#snapshot" class="btn btn-accent" style="width:100%;justify-content:center;padding-left:26px">Get my free snapshot</a>
-      </div>
-      <div class="tier pop">
-        <h4>Full Report</h4>
-        <div class="tier-tagline">5 rivals · 3-day delivery</div>
-        <div class="price">$747</div>
-        <ul>
-          <li>Everything in the snapshot, on <b>5 rivals</b></li>
-          <li>All 9 sections — <b>plus services &amp; pricing, social &amp; AI search</b></li>
-          <li>The fear callout + ranked 90-day plan</li>
-          <li>Every finding worked through, not just one</li>
-          <li>Yours to keep</li>
-        </ul>
-        <a href="/pages/products/competitor-intel-report/" class="btn btn-accent" style="width:100%;justify-content:center;padding-left:26px">See the full report</a>
-      </div>
-    </div>
-
-    <h2>How it works</h2>
-    <div class="pdp-how dark reveal">
-      <div class="c">
-        <div class="hn">1</div>
-        <h4>Name one rival</h4>
-        <p>Your business, what you do, your suburb, and the competitor to check. Two minutes.</p>
-      </div>
-      <div class="c">
-        <div class="hn">2</div>
-        <h4>We do the research</h4>
-        <p>We score what's publicly visible across the channels in your snapshot. Real data, not guesses.</p>
-      </div>
-      <div class="c">
-        <div class="hn">3</div>
-        <h4>You get the snapshot</h4>
-        <p>A plain-English read on where you stand and the gaps to take — within 24–48 hours.</p>
-      </div>
-    </div>
-
-  </section>
-
-  <!-- STICKY: FREE SNAPSHOT FORM -->
-  <aside class="pdp-aside">
-    <div class="pdp-buybox" id="snapshot">
-      <div class="bb-head">
-        <span class="eyebrow"><span class="dot"></span>Free snapshot</span>
-        <div class="bb-price">$0</div>
-        <div class="bb-cad">1 rival · no card required</div>
-      </div>
-
-      <button type="button" id="open-snapshot" class="btn btn-accent" style="width:100%;justify-content:center;padding:16px;border:none;cursor:pointer;font-size:16px;margin-top:6px">Get my free snapshot →</button>
-      <p style="text-align:center;color:var(--ink2);font-size:13px;margin:12px 0 0">Takes ~2 minutes · 1 rival scored · no card</p>
-
-      <div class="pdp-trust">No spam · no card · 24–48 hrs</div>
-    </div>
-
-    <div class="pdp-nudge gold">
-      Want all 5 rivals + the full dashboard?<br>
-      <a href="/pages/products/competitor-intel-report/">The full report — $747</a>
-    </div>
-  </aside>
-
-</main>
-
-<!-- FINAL CTA -->
-<section class="section cta">
-  <div class="wrap cta-inner">
-    <span class="eyebrow gold reveal" style="background:rgba(242,163,59,.12);border-color:rgba(242,163,59,.3);color:var(--amber)"><span class="dot"></span>Free — no card</span>
-    <h2 class="display reveal d1">See where you stand. <em>Free.</em></h2>
-    <p class="reveal d2">One rival, scored across 3 channels with one fix worked through in full, in plain English — within 24–48 hours. No call, no card.</p>
-    <div class="cta-btns reveal d2">
-      <a href="#snapshot" class="btn btn-light">Get my free snapshot
-        <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a href="/pages/products/competitor-intel-report/" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Or see the full report</a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <div class="brand"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></div>
-        <p class="footer-desc">Marketing intelligence for local businesses. We run the tests, score your rivals, and hand you the evidence.</p>
-      </div>
-      <div><h5>Products</h5><ul>
-        <li><a href="/pages/products/competitor-intel-report/">Competitor Intelligence</a></li>
-        <li><a href="/pages/services/#deliver">Ad Pulse</a></li>
-        <li><a href="/pages/services/">All products</a></li>
-      </ul></div>
-      <div><h5>Company</h5><ul>
-        <li><a href="/pages/about/">About</a></li>
-        <li><a href="/pages/results/">Results</a></li>
-        <li><a href="/pages/contact/">Contact</a></li>
-      </ul></div>
-      <div><h5>Resources</h5><ul>
-        <li><a href="/pages/blog/">Blog</a></li>
-        <li><a href="/pages/faq/">FAQ</a></li>
-        <li><a href="/pages/how-it-works/">How it works</a></li>
-      </ul></div>
-    </div>
-    <div class="footer-bottom">
-      <div class="c">© 2026 Bare Bayside Labs. All rights reserved.</div>
-      <div class="c">Marketing systems that run without you.</div>
-    </div>
-  </div>
-</footer>
+<section class="band closeband"><div class="wrap">
+  <span class="kicker" style="color:var(--gold)">Hi, it's Ed from Bare Bayside Labs.</span>
+  <h2>See where you stand. Free.</h2>
+  <p>One rival. Three channels. One fix, in full.</p>
+  <div class="acts"><a class="btn" href="#snapshot">Get my free snapshot</a><a class="lnk" href="/pages/products/competitor-intel-report/">Or see the full report</a></div>
+</div></section>
+<aside class="float" id="float" aria-label="Get the free snapshot"><b>Free</b><span>1 rival, in your inbox<br>within 24 to 48 hours</span><a class="btn" href="#snapshot">Get my free snapshot</a></aside>
+<footer class="nlfoot" id="footer"><div class="fnav"><a href="/pages/services/">Services</a><a href="/pages/competitor-intel/">Free snapshot</a><a href="/pages/products/competitor-intel-report/">Competitor report</a><a href="/pages/products/full-lab-setup/">Full Lab Setup</a><a href="/pages/deliver/">Deliver</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/">Blog</a><a href="/pages/about/">About</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/">Sign in</a></div><div class="fb"><span>© 2026 Bare Bayside Labs. All rights reserved.</span><span>Marketing systems that run without you.</span></div></footer>
 
 <script>
-if(location.search.indexOf('still')>-1){
-  var s=document.createElement('style');s.textContent='.hero{min-height:auto!important}';document.head.appendChild(s);
-  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
-}else{
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-}
-</script>
+const bg=document.getElementById('bg');bg.src='/assets/newlook/discover-bg/discover-scope-quarter-'+(innerWidth<760?'1280':'1920')+'.mp4';bg.play&&bg.play().catch(()=>{});
+const nav=document.querySelector('.nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+const fl=document.getElementById('float'),seen=new Map();
+const io=new IntersectionObserver(es=>{es.forEach(e=>seen.set(e.target,e.isIntersecting));
+  fl.classList.toggle('show',!seen.get(document.querySelector('.buy'))&&!seen.get(document.querySelector('.closeband'))&&!seen.get(document.querySelector('.way.us')))},{threshold:0});
+['.buy','.closeband','.way.us'].forEach(q=>io.observe(document.querySelector(q)));
+document.addEventListener('toggle',e=>{if(e.target.matches&&e.target.matches('.qa[open]'))document.querySelectorAll('.qa[open]').forEach(d=>d!==e.target&&(d.open=false))},true);
+</script><style>.snap-modal{--white:#0a1220;--ink:#fff;--ink2:#A9B6C8;--line:rgba(255,255,255,.16);--accent:#34D399;--accent-tint:rgba(52,211,153,.12);--accent-line:rgba(52,211,153,.4)}.snap-modal__card{border:1px solid rgba(52,211,153,.45);box-shadow:0 30px 90px rgba(0,0,0,.6)}.snap-title{font-family:"BBL Display","Red Hat Display",sans-serif!important;text-transform:none!important;letter-spacing:0!important;color:#6EE7B7!important;font-weight:500}.snap-fld{background:rgba(255,255,255,.04)!important;color:#fff!important}.snap-fld option{color:#000}.snap-modal .btn{background:var(--gold,#FFB62D);color:#120C02;border-radius:11px;font-weight:700}.snap-back{color:#fff!important}.snap-modal label{color:#E8EEF6!important}.snap-modal p{color:#A9B6C8}</style>
 <!-- ============ FREE SNAPSHOT MODAL (3-step) ============ -->
 <style>
   .snap-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
@@ -736,5 +654,6 @@ if(location.search.indexOf('still')>-1){
 </script>
 <div data-bbl-chat data-site="bbl" data-endpoint="https://siteagent-7006497428.development.catalystserverless.com.au/server/site_agent/"></div>
 <script src="/js/bbl-chat.js?v=1" defer></script>
-</body>
-</html>
+<script src="/js/bbl-contact.js" defer></script>
+<script src="/js/bbl-nav.js" defer></script>
+</body></html>

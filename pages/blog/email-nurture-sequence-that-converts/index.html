@@ -1,18 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
   <!-- Zoho PageSense (smart code) -->
   <script id="pagesenseCode">!function(){var e="1.0",t=document,a=window,n="zps-page-screen",r=t.head||t.getElementsByTagName("head")[0],i=t.getElementById("pagesenseCode");if(!t.getElementById(n)){var o=t.createElement("style");o.type="text/css",o.id=n;var s="body { background: transparent !important; opacity: 0 !important; visibility: hidden !important; } html { opacity: 0 !important; visibility: hidden !important; }";o.styleSheet?o.styleSheet.cssText=s:o.appendChild(t.createTextNode(s)),r.firstChild?r.insertBefore(o,r.firstChild):r.appendChild(o),a._ps_conf={};var c={addScript:function(e){try{var n=t.createElement("script");if(n.type="text/javascript",n.async=!0,e.src?n.src=e.src:e.text&&(void 0!==n.text?n.text=e.text:n.appendChild(t.createTextNode(e.text))),i&&i.getAttribute){var o=i.getAttribute("nonce");o&&n.setAttribute("nonce",o)}n.onload=n.onreadystatechange=function(){this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState||(n.onload=n.onreadystatechange=null,a._ps_conf&&a._ps_conf.pauseRenderForManualActivation?clearTimeout(d):c.revealPage())},n.onerror=function(){c.revealPage()},r.appendChild(n)}catch(e){throw c.revealPage(),e}},revealPage:function(){var e=t.getElementById(n);e&&e.parentNode&&e.parentNode.removeChild(e)}},d=setTimeout((function(){c.revealPage()}),1e4),p=c.revealPage;c.revealPage=function(){clearTimeout(d),p()};try{a._ps_conf&&a._ps_conf.pauseRenderForManualActivation&&(a.pagesense=a.pagesense||[],a.pagesense.push=function(e){e&&"activate"==e[0]&&c&&c.revealPage()}),a._ps_conf?a._ps_conf.version=e:a._ps_conf={version:e},c.addScript({src:"https://cdn-au.pagesense.io/js/yourrentalhomefinders/14574dedc7ea4fed9f16b7fea65d59f6.js"})}catch(e){c.revealPage()}}}();</script>
   <title>How to Build an Email Nurture Sequence That Converts</title>
   <meta name="description" content="Most nurture sequences die in spam folders. The 5-touch framework that turns cold subscribers into ready buyers — with the timing and triggers behind each.">
   <link rel="canonical" href="https://barebaysidelabs.com/pages/blog/email-nurture-sequence-that-converts/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/redesign.css?v=51">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -27,7 +19,6 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How to Build an Email Nurture Sequence That Converts">
   <meta name="twitter:description" content="Most nurture sequences die in spam folders. The 5-touch framework that turns cold subscribers into ready buyers — with the timing and triggers behind each.">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -124,72 +115,111 @@
     ]
   }
   </script>
-</head>
-<body>
-<div class="grain"></div>
+<link rel="stylesheet" href="/assets/newlook/fonts/bbl-display.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#060B16;--black:#03060C;--gold:#FFB62D;--green:#39FF14;--body:#E8EEF6;--muted:#A9B6C8;--glass:rgba(10,20,34,.62);--edge:rgba(140,220,255,.2)}
+*{box-sizing:border-box}
+html,body{margin:0;color:#fff;font:17px/1.65 'Red Hat Text',system-ui,sans-serif;overflow-x:clip;
+  background:radial-gradient(1200px 700px at 85% 20%,rgba(255,182,45,.07),transparent 60%),radial-gradient(900px 600px at 10% 70%,rgba(56,189,248,.06),transparent 60%),var(--night)}
+a{color:inherit}
+h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;margin:0;line-height:1.14}
+.nav{position:fixed;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:26px;padding:16px clamp(16px,4vw,56px)}
+.nav::before{content:"";position:absolute;inset:0 0 -34px 0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:linear-gradient(180deg,rgba(6,11,22,.7) 0%,rgba(6,11,22,.38) 55%,rgba(6,11,22,0) 100%);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  -webkit-mask-image:linear-gradient(180deg,#000 45%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent)}
+.nav.solid::before{opacity:1}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'BBL Display','Red Hat Display',sans-serif;font-size:17px;letter-spacing:.04em}
+.brand img{width:34px;height:34px;object-fit:contain}
+.brand b{font-weight:500;color:var(--gold)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;align-items:center}
+.links a{color:var(--body);text-decoration:none}.links a.on,.links a:hover{color:#fff}
+.links .cta{background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:9px 16px;box-shadow:0 0 22px rgba(255,182,45,.4)}
+.btn{display:inline-block;background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:13px 22px;text-decoration:none;box-shadow:0 0 28px rgba(255,182,45,.45)}
+.lnk{font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.wrap{width:min(1180px,calc(100vw - 48px));margin:0 auto}
+.kicker{font-size:14px;color:var(--gold)}
+/* the header: the title ON the picture; the picture fades into the page below */
+.cover{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--night) 0%,rgba(6,11,22,.82) 22%,rgba(6,11,22,.25) 55%,rgba(6,11,22,.05) 75%),
+  linear-gradient(90deg,rgba(6,11,22,.75) 0%,rgba(6,11,22,.25) 45%,rgba(6,11,22,0) 70%)}
+.cover .wrap{position:relative;z-index:2;padding:0 0 64px}
+.cover h1{font-size:clamp(36px,4.6vw,64px);max-width:900px;text-shadow:0 2px 24px rgba(0,0,0,.8),0 0 30px rgba(255,190,80,.25)}
+.cover .meta{margin-top:18px;color:var(--body);font-size:15px;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.cover .meta b{color:var(--gold);font-weight:500}
+.cover .stand{max-width:640px;margin-top:16px;font-size:19px;color:var(--body);text-shadow:0 1px 10px rgba(0,0,0,.9)}
+/* Edward 2026-12-18: "the account should be like… sign in… So we can have a sign in button". The customer member
+   zone (account.barebaysidelabs.com): a quiet outlined button beside the gold Free snapshot */
+.links .signin{border:1px solid rgba(255,255,255,.38);border-radius:10px;padding:8px 15px}
+.links .signin:hover{border-color:var(--gold);color:var(--gold)}
+.footer{margin-top:90px;padding:60px clamp(16px,4vw,56px) 34px;background:linear-gradient(180deg,rgba(3,6,12,0),var(--black) 40%)}
+.footer .bottom{max-width:1180px;margin:0 auto;padding-top:18px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}
+@media (max-width:900px){.links{display:none}}
+@media (max-width:760px){.cover{min-height:78vh}.cover .wrap{padding-bottom:40px}.wrap{width:calc(100vw - 32px)}}
 
-<!-- NAV -->
-<nav class="nav">
-  <div class="nav-pill">
-    <a href="/" class="brand" aria-label="Bare Bayside Labs home"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/pages/services/">Services</a>
-      <a href="/pages/how-it-works/">How it works</a>
-      <a href="/pages/results/">Results</a>
-      <a href="/pages/about/">About</a>
-      <a href="/pages/blog/" class="active">Blog</a>
-      <a href="/pages/faq/">FAQ</a>
-      <a href="https://account.barebaysidelabs.com/">Account</a>
-      <a href="/pages/competitor-intel/#free-snapshot" class="nav-cta">Free snapshot</a>
-    </div>
-    <button class="burger" onclick="document.querySelector('.mobile').classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+.layout{display:grid;grid-template-columns:minmax(0,720px) 300px;gap:64px;justify-content:center;margin-top:8px}
+.prose{font-size:18.5px;line-height:1.75;color:#C3CCD8}
+.prose .lede{font-size:22px;line-height:1.6;color:#DDE4EC;margin:0 0 30px}
+.prose h2{font-size:clamp(26px,2.4vw,34px);color:#EEF2F6;margin:56px 0 14px;scroll-margin-top:100px}
+.prose p{margin:0 0 18px}
+.prose ul{margin:0 0 18px;padding-left:22px}.prose li{margin:0 0 10px}.prose li strong{color:#E4EAF1}
+.prose h3.q{font-size:19px;color:var(--gold);margin:26px 0 8px;font-weight:500}
+.prose a.btn{color:#120C02;border-bottom:0}
+.part.tint{position:relative;margin:48px -44px;padding:6px 44px 24px;border-radius:22px;background:var(--paper);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.part.tint h2{margin-top:34px;color:var(--ink)}.part.tint h2::before{content:"";display:block;width:44px;height:4px;border-radius:2px;margin-bottom:16px;background:rgb(var(--c))}
+.part.tint p,.part.tint li{color:var(--ink)}.part.tint strong,.part.tint li strong{color:var(--ink)}
+.part.tint a{color:#9A5B00;border-bottom-color:rgba(154,91,0,.45)}
+.part.tint .fact{background:#F4F5F7;border-color:rgba(0,0,0,.1);box-shadow:none}.part.tint .fact p{color:var(--ink)}
+.part.tint figure{border-color:rgba(0,0,0,.12)}
+@media (max-width:760px){.part.tint{margin:36px -16px;padding:2px 16px 14px;border-radius:18px}}
+.prose a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(255,182,45,.45)}
+.prose figure{margin:34px 0;border-radius:16px;overflow:hidden;border:1px solid var(--edge)}
+.prose figure img{display:block;width:100%}
+.fact{margin:26px 0;padding:18px 22px;border-color:rgba(255,182,45,.35)}
+.fact p{margin:6px 0 0;font-size:16.5px;color:var(--body)}
+.side{position:sticky;top:110px;align-self:start;display:grid;gap:18px}
+.toc{padding:18px 20px}
+.toc h3{font-size:18px;font-weight:400;margin-bottom:8px}
+.toc a{display:block;padding:7px 0 7px 14px;border-left:2px solid rgba(255,255,255,.12);color:var(--muted);text-decoration:none;font-size:15px;line-height:1.4}
+.toc a.on{border-left-color:var(--gold);color:#fff}
+.cta-card{padding:20px 22px;border-color:rgba(255,182,45,.5);background:rgba(40,28,8,.55)}
+.cta-card h3{font-size:22px}
+.cta-card p{color:var(--body);font-size:15px;margin:8px 0 14px}
+.endcta{margin:60px 0 0;padding:30px 32px;border-color:rgba(255,182,45,.5);background:rgba(40,28,8,.5)}
+.endcta h2{margin:0 0 8px}
+@media (max-width:1000px){.layout{grid-template-columns:1fr}.side{position:static;order:-1}.toc{display:none}}
+
+.prose table{width:100%;border-collapse:collapse;margin:24px 0;font-size:16px}.prose th,.prose td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
+.prose th{color:#fff;font-weight:500}.part.tint th,.part.tint td{border-bottom-color:rgba(0,0,0,.12);color:var(--ink)}
+.prose h3{font-size:21px;color:#EEF2F6;margin:30px 0 10px}.part.tint h3{color:var(--ink)}
+.prose ol{margin:0 0 18px;padding-left:24px}.prose blockquote{margin:24px 0;padding:6px 0 6px 18px;border-left:3px solid var(--gold);color:#DDE4EC}
+.prose .aband{margin:34px 0;padding:22px 24px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--edge);overflow:clip}
+.prose details{border-top:1px solid rgba(255,255,255,.12);padding:4px 0}.prose summary{cursor:pointer;list-style:none;padding:14px 0;font-size:19px;color:var(--gold);font-weight:500}
+.prose summary::-webkit-details-marker{display:none}.prose details p{margin:0 0 14px}
+.part.tint details{border-top-color:rgba(0,0,0,.12)}.part.tint summary{color:#9A5B00}
+.prose .article-related{padding-left:20px}.prose .reveal{opacity:1!important;transform:none!important}
+</style>
+<style>.nlfoot{position:relative;z-index:1;margin-top:60px;padding:46px clamp(16px,4vw,56px) 30px;background:linear-gradient(180deg,rgba(3,6,12,0),#03060C 40%)}.nlfoot .fnav{max-width:1180px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:10px 24px}.nlfoot .fnav a{color:#A9B6C8;text-decoration:none;font-size:15px}.nlfoot .fnav a:hover{color:#FFB62D}.nlfoot .fb{max-width:1180px;margin:0 auto;padding-top:16px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}</style></head><body>
+<nav class="nav"><a class="brand" href="/"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a><div class="links"><a href="/">Home</a><a href="/pages/services/">Services</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/" class="on">Blog</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/" class="signin">Sign in</a><a href="/pages/competitor-intel/#snapshot" class="cta">Free snapshot</a></div></nav>
+<header class="cover">
+  <img src="/assets/images/blog/blog-email-nurture-sequence-that-converts.jpg" alt="">
+  <div class="wrap">
+    <span class="kicker">Automation · 8 min read</span>
+    <h1>How to build an email nurture sequence that actually converts</h1>
+    <p class="stand">Most &quot;nurture sequences&quot; are five emails that all say the same thing in slightly different words. The subscriber unsubscribes by email three. The seller wonders why nothing&#x27;s converting. The problem isn&#x27;t the writing — it&#x27;s the structure. A real nurture sequence moves a subscriber through five clear emotional stages, each with its own job. Get the structure right and the copy almost writes itself. Here&#x27;s the 5-touch framework, the timing, and the trigger logic behind each touch.</p>
   </div>
-</nav>
-<div class="mobile">
-  <a href="/" onclick="this.parentElement.classList.remove('open')">Home</a>
-  <a href="/pages/services/" onclick="this.parentElement.classList.remove('open')">Services</a>
-  <a href="/pages/how-it-works/" onclick="this.parentElement.classList.remove('open')">How it works</a>
-  <a href="/pages/results/" onclick="this.parentElement.classList.remove('open')">Results</a>
-  <a href="/pages/about/" onclick="this.parentElement.classList.remove('open')">About</a>
-  <a href="/pages/blog/" onclick="this.parentElement.classList.remove('open')">Blog</a>
-  <a href="/pages/faq/" onclick="this.parentElement.classList.remove('open')">FAQ</a>
-  <a href="https://account.barebaysidelabs.com/">Account</a>
-  <a href="/pages/competitor-intel/#free-snapshot" class="cta-m" onclick="this.parentElement.classList.remove('open')">Get your free snapshot</a>
-</div>
-
-<main class="article" style="--accent:#0E9C6E;--accent-tint:rgba(14,156,110,.08);--accent-line:rgba(14,156,110,.24)">
-
-  <!-- DARK HERO -->
-  <header class="article-head">
-    <div class="wrap">
-      <nav class="article-crumb" aria-label="Breadcrumb">
-        <a href="/pages/blog/">Blog</a><span class="sep">/</span>
-        <a href="/pages/blog/automation/">Automation</a><span class="sep">/</span>
-        <span>Email Nurture Sequence That Converts</span>
-      </nav>
-      <span class="eyebrow"><span class="dot"></span>Automation</span>
-      <h1 class="article-title">How to build an email nurture sequence that actually converts</h1>
-      <div class="article-meta">
-        <span class="m">18 May 2026</span>
-        <span class="dot"></span>
-        <span class="m">8 min read</span>
-      </div>
-      <figure class="article-figure reveal">
-        <img src="/assets/images/blog/blog-email-nurture-sequence-that-converts.jpg" alt="Five glowing emerald envelopes arranged in a flowing curved sequence — five-touch email nurture framework" fetchpriority="high">
-      </figure>
-    </div>
-  </header>
-
-  <!-- TWO-COLUMN: reading column + sticky sidebar TOC -->
-  <div class="article-wrap">
-    <div class="article-body">
-
-      <p class="article-lead">Most "nurture sequences" are five emails that all say the same thing in slightly different words. The subscriber unsubscribes by email three. The seller wonders why nothing's converting. The problem isn't the writing — it's the structure. A real nurture sequence moves a subscriber through five clear emotional stages, each with its own job. Get the structure right and the copy almost writes itself. Here's the 5-touch framework, the timing, and the trigger logic behind each touch.</p>
+</header>
+<div class="wrap layout">
+  <article class="prose">
+    <section class="part">
 
       <!-- DARK BLOCK — sections 1-2 -->
       <div class="aband dark reveal">
-        <h2 id="s1"><span class="n">1</span>What a nurture sequence actually does</h2>
+        </section><section class="part"><h2 id="s1"><span class="n">1</span>What a nurture sequence actually does</h2>
         <p>A nurture sequence has one job: take someone who just signed up and walk them from "vaguely interested" to "ready to buy." Five emotional stages, five emails. Not five "stay in touch" notes spread across a month.</p>
         <p>If your nurture is just "here's a tip, here's another tip, here's a 10% off code" — that's not nurture. That's noise.</p>
         <p>Real nurture earns belief. It earns belief by handling a specific objection at each stage, in the order objections actually appear in someone's head.</p>
@@ -197,7 +227,7 @@
           <p><strong>Nurtured leads make 47% larger purchases than non-nurtured leads</strong> — Annuitas Group / DemandGen Report. At Bare Bayside Labs, we see the impact play out cleanly — businesses with even a basic 5-touch sequence convert subscribers at 3-5x the rate of those who just blast newsletters at everyone.</p>
         </div>
 
-        <h2 id="s2"><span class="n">2</span>Touch 1: Welcome + Deliver (Day 0)</h2>
+        </section><section class="part tint" style="--c:16,150,100;--paper:#FFFFFF;--ink:#111418"><h2 id="s2"><span class="n">2</span>Touch 1: Welcome + Deliver (Day 0)</h2>
         <p>Sent within 60 seconds of signup. This is the only email where speed beats craft.</p>
         <p>Job: deliver whatever you promised at signup, plus set the rhythm. "You'll hear from me every few days for the next two weeks. Here's why."</p>
         <p>The mistake most businesses make: skip the welcome and start "selling" at email 1. Subscribers haven't even processed who you are yet. They'll unsubscribe before email 2.</p>
@@ -205,12 +235,12 @@
 
       <!-- LIGHT — sections 3-4 -->
       <div class="reveal">
-        <h2 id="s3"><span class="n">3</span>Touch 2: Story (Day 2)</h2>
+        </section><section class="part"><h2 id="s3"><span class="n">3</span>Touch 2: Story (Day 2)</h2>
         <p>Job: build belief through a real story, not a sales pitch. One customer, one specific outcome, one before-and-after.</p>
         <p>Why day 2: the subscriber's curiosity is still warm, but skepticism is starting to creep in. A specific story converts skepticism into "wait, this works for people like me."</p>
         <p>What to avoid: generic case studies. "Our client increased revenue by 200%" reads as marketing fluff. "Mark, a plumber in Sandringham, was spending 4 hours a week chasing quotes. Now he spends 20 minutes." That converts.</p>
 
-        <h2 id="s4"><span class="n">4</span>Touch 3: Teach (Day 5)</h2>
+        </section><section class="part tint" style="--c:37,99,200;--paper:#FFFFFF;--ink:#111418"><h2 id="s4"><span class="n">4</span>Touch 3: Teach (Day 5)</h2>
         <p>Job: give them a useful framework they can act on this week — even if they never buy from you.</p>
         <p>The teach email earns the right to sell later. Subscribers remember the email that helped them. They open the next one.</p>
         <p>What makes a teach email work: specific enough to act on, but pointing at a gap they need help to fully close. Show them the map. Don't drive them to the destination.</p>
@@ -218,7 +248,7 @@
 
       <!-- DARK BLOCK — sections 5-6 -->
       <div class="aband dark reveal">
-        <h2 id="s5"><span class="n">5</span>Touch 4: Soft Offer (Day 9)</h2>
+        </section><section class="part"><h2 id="s5"><span class="n">5</span>Touch 4: Soft Offer (Day 9)</h2>
         <p>Job: make the offer. Not pushy. Not coy. Direct.</p>
         <p>By day 9, the subscriber has had three useful emails. They know who you are, they've seen a story, they've learned something. Now they're either going to buy or they're not — and you owe them the chance to.</p>
         <p>What works: name the problem you solve, name the price, name the next step. One link, one ask.</p>
@@ -226,7 +256,7 @@
           <p><strong>Lead nurturing emails get 4-10x the response rate of standalone email blasts</strong> — DemandGen Report 2023. At Bare Bayside Labs, we see this clearly — the same offer, sent cold, converts at 0.5-1%. Sent at touch 4 of a real nurture sequence, the same offer converts at 4-8%.</p>
         </div>
 
-        <h2 id="s6"><span class="n">6</span>Touch 5: Clarify (Day 14)</h2>
+        </section><section class="part tint" style="--c:109,74,210;--paper:#FFFFFF;--ink:#111418"><h2 id="s6"><span class="n">6</span>Touch 5: Clarify (Day 14)</h2>
         <p>Job: handle the last objection. Usually one of three — "I don't have time", "I'm not sure it'll work for me", or "I'll do it later."</p>
         <p>The clarify email is direct. "If you haven't replied yet, here's probably why. Here's the answer." Then the same offer, one more time.</p>
         <p>After touch 5, drop them into a long-term list — monthly newsletter, not active sequence. You've earned the right to keep showing up, but they're no longer in the buy-or-don't window.</p>
@@ -234,12 +264,12 @@
 
       <!-- LIGHT — sections 7-8 -->
       <div class="reveal">
-        <h2 id="s7"><span class="n">7</span>The three things that kill nurture sequences</h2>
+        </section><section class="part"><h2 id="s7"><span class="n">7</span>The three things that kill nurture sequences</h2>
         <p><strong>1. Sending the same message in different words.</strong> If touch 2 and touch 4 could be swapped and nobody noticed, you don't have a sequence. You have a newsletter.</p>
         <p><strong>2. Too long.</strong> 14 days is enough to convert someone who's going to convert. Stretching it to 30+ days just means more unsubscribes before the offer.</p>
         <p><strong>3. No real story.</strong> Generic case studies, vague benefits, made-up testimonials. Subscribers can smell it instantly. One specific real story beats ten polished fake ones.</p>
 
-        <h2 id="s8"><span class="n">8</span>How to segment (without over-engineering)</h2>
+        </section><section class="part tint" style="--c:16,150,100;--paper:#FFFFFF;--ink:#111418"><h2 id="s8"><span class="n">8</span>How to segment (without over-engineering)</h2>
         <p>Most local businesses don't need 12 different nurture sequences. They need two — one for "they downloaded a guide" and one for "they got a quote but didn't buy yet."</p>
         <p>The downloader nurture is about education. The quote-pending nurture is about objection handling. Different emotional starting points, different sequences.</p>
         <p>Past 1,000 subscribers, add segments by service line or industry. Below that, two sequences is plenty.</p>
@@ -247,7 +277,7 @@
 
       <!-- KEY TAKEAWAYS (light) -->
       <div class="article-takeaways reveal">
-        <h2 id="takeaways">Key takeaways</h2>
+        </section><section class="part tint" style="--c:196,130,10;--paper:#FFFFFF;--ink:#111418"><h2 id="takeaways">Key takeaways</h2>
         <ul>
           <li><strong>5 touches, 14 days, 5 emotional stages</strong> — welcome, story, teach, offer, clarify.</li>
           <li><strong>Each email has ONE job.</strong> If two emails could be swapped, you don't have a sequence.</li>
@@ -259,7 +289,7 @@
       </div>
 
       <!-- FAQ -->
-      <h2 id="faq" class="reveal">Common questions</h2>
+      </section><section class="part"><h2 id="faq" class="reveal">Common questions</h2>
       <div class="article-faq reveal">
         <details>
           <summary>How long should each email be?</summary>
@@ -284,7 +314,7 @@
       </div>
 
       <!-- RELATED -->
-      <h2 id="related" class="reveal">Related articles</h2>
+      </section><section class="part"><h2 id="related" class="reveal">Related articles</h2>
       <ul class="article-related reveal">
         <li><a href="/pages/blog/stop-losing-leads/">How to Stop Losing Leads: The Automated Follow-Up System</a></li>
         <li><a href="/pages/blog/3-automations-every-local-business-needs/">3 Automations Every Local Business Should Set Up First</a></li>
@@ -292,94 +322,25 @@
       </ul>
 
       <!-- END CTA -->
-      <div class="article-cta reveal">
-        <div class="ck">Build the Lab · coming soon</div>
-        <h3>Want to build this yourself, step by step?</h3>
-        <p>Build the Lab is our click-by-click recipe for setting up your own lead capture, follow-up and analytics — built in your accounts, yours to keep. It's coming soon. Start with a free competitor snapshot and you'll hear first.</p>
-        <a href="/pages/competitor-intel/?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign=email-nurture-sequence-that-converts&amp;utm_content=end-cta#free-snapshot" class="btn btn-accent">Get your free snapshot<span class="ic">→</span></a>
-      </div>
+      
 
-    </div><!-- /.article-body -->
-
-    <!-- STICKY SIDEBAR -->
-    <aside class="article-aside">
-      <div class="stick">
-        <div class="article-toc">
-          <div class="aside-h">On this page</div>
-          <a href="#s1">1. What a nurture sequence does</a>
-          <a href="#s2">2. Touch 1: Welcome + Deliver</a>
-          <a href="#s3">3. Touch 2: Story</a>
-          <a href="#s4">4. Touch 3: Teach</a>
-          <a href="#s5">5. Touch 4: Soft Offer</a>
-          <a href="#s6">6. Touch 5: Clarify</a>
-          <a href="#s7">7. What kills sequences</a>
-          <a href="#s8">8. How to segment</a>
-          <a href="#faq">Common questions</a>
-        </div>
-        <div class="aside-cat">
-          <div class="aside-h">In this category</div>
-          <a href="/pages/blog/email-nurture-sequence-that-converts/" class="active">Email Nurture Sequence That Converts</a>
-          <a href="/pages/blog/stop-losing-leads/">How to Stop Losing Leads</a>
-          <a href="/pages/blog/3-automations-every-local-business-needs/">3 Automations Every Local Business Needs</a>
-          <a href="/pages/blog/do-you-need-a-crm/">Do You Need a CRM?</a>
-        </div>
-      </div>
-    </aside>
-  </div><!-- /.article-wrap -->
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <div class="brand"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></div>
-        <p class="footer-desc">Marketing intelligence for local businesses. We run the tests, score your rivals, and hand you the evidence.</p>
-      </div>
-      <div><h5>Products</h5><ul>
-        <li><a href="/pages/products/competitor-intel-report/">Competitor Intelligence</a></li>
-        <li><a href="/pages/services/">Intelligence Reports</a></li>
-        <li><a href="/pages/services/">Marketing Systems</a></li>
-        <li><a href="/pages/services/">Strategy Sessions</a></li>
-      </ul></div>
-      <div><h5>Company</h5><ul>
-        <li><a href="/pages/about/">About</a></li>
-        <li><a href="/pages/results/">Results</a></li>
-        <li><a href="/pages/how-it-works/">How it works</a></li>
-        <li><a href="/pages/contact/">Contact</a></li>
-      </ul></div>
-      <div><h5>Resources</h5><ul>
-        <li><a href="/pages/blog/">Blog</a></li>
-        <li><a href="/strategy/">Free strategy tool</a></li>
-        <li><a href="/pages/faq/">FAQ</a></li>
-      </ul></div>
-    </div>
-    <div class="footer-bottom">
-      <div class="c">© 2026 Bare Bayside Labs. All rights reserved.</div>
-      <div class="c">Marketing systems that run without you.</div>
-    </div>
-  </div>
-</footer>
-
+    </section>
+    <div class="endcta glass"><span class="kicker">Hi, it's Ed from Bare Bayside Labs.</span><h2>Want to build this yourself, step by step?</h2>
+      <p>Build the Lab is our click-by-click recipe for setting up your own lead capture, follow-up and analytics — built in your accounts, yours to keep. It&#x27;s coming soon. Start with a free competitor snapshot and you&#x27;ll hear first.</p><a class="btn" href="/pages/competitor-intel/?utm_source=blog&utm_medium=organic&utm_campaign=email-nurture-sequence-that-converts&utm_content=end-cta#snapshot">Get your free snapshot</a></div>
+  </article>
+  <aside class="side">
+    <nav class="glass toc" aria-label="In this article"><h3>In this article</h3><a href="#s1">1What a nurture sequence actually does</a><a href="#s2">2Touch 1: Welcome + Deliver (Day 0)</a><a href="#s3">3Touch 2: Story (Day 2)</a><a href="#s4">4Touch 3: Teach (Day 5)</a><a href="#s5">5Touch 4: Soft Offer (Day 9)</a><a href="#s6">6Touch 5: Clarify (Day 14)</a><a href="#s7">7The three things that kill nurture sequences</a><a href="#s8">8How to segment (without over-engineering)</a><a href="#takeaways">Key takeaways</a><a href="#faq">Common questions</a><a href="#related">Related articles</a></nav>
+    <div class="glass cta-card"><h3>Free snapshot</h3><p>See where one rival is beating you. About 2 minutes, no card.</p><a class="btn" href="/pages/competitor-intel/#snapshot">Get it free</a></div>
+  </aside>
+</div>
+<footer class="nlfoot" id="footer"><div class="fnav"><a href="/pages/services/">Services</a><a href="/pages/competitor-intel/">Free snapshot</a><a href="/pages/products/competitor-intel-report/">Competitor report</a><a href="/pages/products/full-lab-setup/">Full Lab Setup</a><a href="/pages/deliver/">Deliver</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/">Blog</a><a href="/pages/about/">About</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/">Sign in</a></div><div class="fb"><span>© 2026 Bare Bayside Labs. All rights reserved.</span><span>Marketing systems that run without you.</span></div></footer>
+<script>const nav=document.querySelector('.nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});</script>
 <script>
-if(location.search.indexOf('still')>-1){
-  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
-}else{
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-}
-// sticky TOC scroll-spy
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.article-toc a'));
-  if(!links.length)return;
-  var map={};links.forEach(function(l){var id=l.getAttribute('href').slice(1);var t=document.getElementById(id);if(t)map[id]={link:l,target:t};});
-  var spy=new IntersectionObserver(function(es){
-    es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.remove('active')});var id=e.target.id;if(map[id])map[id].link.classList.add('active');}});
-  },{rootMargin:'-18% 0px -72% 0px'});
-  Object.keys(map).forEach(function(id){spy.observe(map[id].target)});
-})();
+const heads=[...document.querySelectorAll('.prose h2[id]')],links=[...document.querySelectorAll('.toc a')];
+addEventListener('scroll',()=>{let i=0;heads.forEach((h,k)=>{if(h.getBoundingClientRect().top<innerHeight*.35)i=k});links.forEach((a,k)=>a.classList.toggle('on',k===i))},{passive:true});
 </script>
 <div data-bbl-chat data-site="bbl" data-endpoint="https://siteagent-7006497428.development.catalystserverless.com.au/server/site_agent/"></div>
 <script src="/js/bbl-chat.js?v=1" defer></script>
-</body>
-</html>
+<script src="/js/bbl-contact.js" defer></script>
+<script src="/js/bbl-nav.js" defer></script>
+</body></html>

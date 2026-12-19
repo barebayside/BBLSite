@@ -1,0 +1,5 @@
+/* BBL Display: Edward's pick 2026-12-18 (type board v3, option E). Red Hat Display (OFL), set at fixed weights and renamed as BBL's own. Body: Red Hat Text. */
+@font-face{font-family:'BBL Display';src:url('BBLDisplayLight.ttf') format('truetype');font-weight:300;font-display:swap}
+@font-face{font-family:'BBL Display';src:url('BBLDisplay.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'BBL Display';src:url('BBLDisplayMedium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'BBL Text';src:url('../base/RedHatText[wght].ttf') format('truetype');font-weight:300 700;font-display:swap}
