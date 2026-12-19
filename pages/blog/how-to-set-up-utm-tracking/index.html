@@ -156,6 +156,8 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
 .prose summary::-webkit-details-marker{display:none}.prose details p{margin:0 0 14px}
 .part.tint details{border-top-color:rgba(0,0,0,.12)}.part.tint summary{color:#9A5B00}
 .prose .article-related{padding-left:20px}.prose .reveal{opacity:1!important;transform:none!important}
+.prose h2 .n{display:inline-flex;align-items:center;justify-content:center;min-width:1.6em;height:1.6em;margin-right:.45em;border-radius:50%;font-size:.7em;vertical-align:.18em;background:rgba(255,182,45,.14);color:var(--gold);font-weight:500}
+.part.tint h2 .n{background:rgba(var(--c),.12);color:rgb(var(--c))}
 </style>
 <style>.nlfoot{position:relative;z-index:1;margin-top:60px;padding:46px clamp(16px,4vw,56px) 30px;background:linear-gradient(180deg,rgba(3,6,12,0),#03060C 40%)}.nlfoot .fnav{max-width:1180px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:10px 24px}.nlfoot .fnav a{color:#A9B6C8;text-decoration:none;font-size:15px}.nlfoot .fnav a:hover{color:#FFB62D}.nlfoot .fb{max-width:1180px;margin:0 auto;padding-top:16px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}</style></head><body>
 <nav class="nav"><a class="brand" href="/"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a><div class="links"><a href="/">Home</a><a href="/pages/services/">Services</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/" class="on">Blog</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/" class="signin">Sign in</a><a href="/pages/competitor-intel/#snapshot" class="cta">Free snapshot</a></div></nav>
@@ -169,12 +171,7 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
 </header>
 <div class="wrap layout">
   <article class="prose">
-    <section class="part">
-
-      
-
-      <div class="aband dark reveal">
-        </section><section class="part"><h2 id="s1"><span class="n">1</span>What a UTM Actually Is</h2>
+    <section class="part"><h2 id="s1"><span class="n">1</span>What a UTM Actually Is</h2>
         <p>A UTM is just extra text added to the end of a web link. Nothing is installed, and nothing is paid for.</p>
         <p>When someone clicks a link with UTM tags, their browser passes that text along to your analytics tool. The tool reads it and records where the visitor came from. That's the whole trick.</p>
         <p>Here's what one looks like. A normal link:</p>
@@ -186,9 +183,9 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
         <p>There are five UTM tags. You don't always need all five — the first three do most of the work.</p>
         <ul><li><strong>utm_source</strong> — <em>where</em> the link lives. The specific place: <code>facebook</code>, <code>google</code>, <code>newsletter</code>, <code>instagram</code>.</li><li><strong>utm_medium</strong> — <em>what type</em> of channel it is: <code>social</code>, <code>email</code>, <code>cpc</code> (paid ads), <code>referral</code>.</li><li><strong>utm_campaign</strong> — <em>which campaign</em> it's part of: <code>spring-promo</code>, <code>winter-sale</code>, <code>new-service-launch</code>.</li><li><strong>utm_term</strong> — the paid keyword, if you're tracking one. Mostly for ad campaigns. Optional.</li><li><strong>utm_content</strong> — <em>which version</em> of a link, when you have two in the same place: <code>top-button</code> vs <code>footer-link</code>. Optional.</li></ul>
         <p>A simple way to remember the three that matter: <strong>source</strong> is the website, <strong>medium</strong> is the channel type, <strong>campaign</strong> is the reason you're running it.</p>
-      </div>
+      
 
-      <div class="reveal">
+      
         </section><section class="part"><h2 id="s3"><span class="n">3</span>How to Build a UTM Link (The Free Way)</h2>
         <p>You never have to type these by hand. Google gives you a free tool that builds the link for you.</p>
         <h3>Step 1 — Open Google's Campaign URL Builder</h3>
@@ -208,9 +205,9 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
         <ul><li><strong>Always lowercase.</strong> <code>facebook</code>, never <code>Facebook</code>.</li><li><strong>Use hyphens, not spaces.</strong> <code>spring-promo</code>, never <code>spring promo</code>.</li><li><strong>Keep a short, fixed list.</strong> Decide once that your channels are <code>facebook</code>, <code>instagram</code>, <code>google</code>, <code>newsletter</code> — and never invent new spellings.</li><li><strong>Write it down.</strong> Keep a simple sheet of your standard sources, mediums, and campaign names so every link matches.</li></ul>
         <div class="article-callout"><p>At Bare Bayside Labs, we see more UTM setups ruined by messy naming than by anything technical. The tags are easy. The discipline of spelling them the same way every time is what makes the reports trustworthy.</p></div>
         <p>Spend five minutes agreeing your naming before you build a single link. It saves hours of confusing reports later.</p>
-      </div>
+      
 
-      <div class="aband dark reveal">
+      
         </section><section class="part"><h2 id="s5"><span class="n">5</span>How to See It All in GA4</h2>
         <p>Once your tagged links are out in the world, you need somewhere to read the results. That's Google Analytics 4 — GA4 — and it's also free.</p>
         <p>GA4 reads UTM tags automatically. You don't configure anything; if your analytics is installed on your site, it's already capturing the tags from every tagged link.</p>
@@ -220,14 +217,14 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
         <p>UTM tracking is the measurement layer under everything else you do. It's how you know which marketing is worth keeping.</p>
         <p>It pairs naturally with your follow-up system: when a tagged lead comes in, you know both <em>where</em> they came from and that they'll get chased properly. See <a href="/pages/blog/follow-up-journey-after-enquiry/">the follow-up journey, mapped</a> for how source-tracking slots into the bigger picture, and <a href="/pages/blog/marketing-automation-small-business/">marketing automation for small business</a> for where it fits in the whole system.</p>
         <p>And if your ads feel like they're not working, this is step one — because without UTMs, you genuinely can't tell. <a href="/pages/blog/why-ads-not-working/">Why your ads aren't working</a> starts here.</p>
-      </div>
+      
 
       <figure class="article-figure reveal">
         <img src="/assets/images/blog/blog-how-to-set-up-utm-tracking-diagram.jpg" alt="Anatomy of a tracked link" loading="lazy" decoding="async">
         <figcaption>Anatomy of a tracked link</figcaption>
       </figure>
 
-      <div class="article-takeaways reveal">
+      
         </section><section class="part tint" style="--c:196,130,10;--paper:#FFFFFF;--ink:#111418"><h2 id="takeaways">Key takeaways</h2>
         <ul>
           <li><strong>UTMs are free text tags added to your links.</strong> Nothing to install, nothing to pay — they just tell your analytics where each visitor came from.</li>
@@ -236,7 +233,7 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
           <li><strong>Naming discipline matters more than the tech.</strong> Lowercase, hyphens, and a short fixed list keep your reports trustworthy.</li>
           <li><strong>GA4 is free and reads UTMs automatically.</strong> Find your results under Acquisition → Traffic acquisition, grouped by source and medium.</li>
         </ul>
-      </div>
+      
 
       </section><section class="part"><h2 id="faq" class="reveal">Common questions</h2>
       <div class="article-faq reveal">
@@ -276,7 +273,7 @@ h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;
       <p>Get a free competitor snapshot — we show you where rivals show up online and where the gaps are.</p><a class="btn" href="/pages/competitor-intel/?utm_source=blog&utm_medium=organic&utm_campaign=how-to-set-up-utm-tracking&utm_content=end-cta#snapshot">Get your free snapshot</a></div>
   </article>
   <aside class="side">
-    <nav class="glass toc" aria-label="In this article"><h3>In this article</h3><a href="#s1">1What a UTM Actually Is</a><a href="#s2">2The 5 UTM Tags</a><a href="#s3">3How to Build a UTM Link (The Free Way)</a><a href="#s4">4A Simple Naming Convention (So It Stays Tidy)</a><a href="#s5">5How to See It All in GA4</a><a href="#s6">6Where This Fits</a><a href="#takeaways">Key takeaways</a><a href="#faq">Common questions</a><a href="#related">Related articles</a></nav>
+    <nav class="glass toc" aria-label="In this article"><h3>In this article</h3><a href="#s1">1. What a UTM Actually Is</a><a href="#s2">2. The 5 UTM Tags</a><a href="#s3">3. How to Build a UTM Link (The Free Way)</a><a href="#s4">4. A Simple Naming Convention (So It Stays Tidy)</a><a href="#s5">5. How to See It All in GA4</a><a href="#s6">6. Where This Fits</a><a href="#takeaways">Key takeaways</a><a href="#faq">Common questions</a><a href="#related">Related articles</a></nav>
     <div class="glass cta-card"><h3>Free snapshot</h3><p>See where one rival is beating you. About 2 minutes, no card.</p><a class="btn" href="/pages/competitor-intel/#snapshot">Get it free</a></div>
   </aside>
 </div>

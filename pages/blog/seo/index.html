@@ -1,18 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
   <!-- Zoho PageSense (smart code) -->
   <script id="pagesenseCode">!function(){var e="1.0",t=document,a=window,n="zps-page-screen",r=t.head||t.getElementsByTagName("head")[0],i=t.getElementById("pagesenseCode");if(!t.getElementById(n)){var o=t.createElement("style");o.type="text/css",o.id=n;var s="body { background: transparent !important; opacity: 0 !important; visibility: hidden !important; } html { opacity: 0 !important; visibility: hidden !important; }";o.styleSheet?o.styleSheet.cssText=s:o.appendChild(t.createTextNode(s)),r.firstChild?r.insertBefore(o,r.firstChild):r.appendChild(o),a._ps_conf={};var c={addScript:function(e){try{var n=t.createElement("script");if(n.type="text/javascript",n.async=!0,e.src?n.src=e.src:e.text&&(void 0!==n.text?n.text=e.text:n.appendChild(t.createTextNode(e.text))),i&&i.getAttribute){var o=i.getAttribute("nonce");o&&n.setAttribute("nonce",o)}n.onload=n.onreadystatechange=function(){this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState||(n.onload=n.onreadystatechange=null,a._ps_conf&&a._ps_conf.pauseRenderForManualActivation?clearTimeout(d):c.revealPage())},n.onerror=function(){c.revealPage()},r.appendChild(n)}catch(e){throw c.revealPage(),e}},revealPage:function(){var e=t.getElementById(n);e&&e.parentNode&&e.parentNode.removeChild(e)}},d=setTimeout((function(){c.revealPage()}),1e4),p=c.revealPage;c.revealPage=function(){clearTimeout(d),p()};try{a._ps_conf&&a._ps_conf.pauseRenderForManualActivation&&(a.pagesense=a.pagesense||[],a.pagesense.push=function(e){e&&"activate"==e[0]&&c&&c.revealPage()}),a._ps_conf?a._ps_conf.version=e:a._ps_conf={version:e},c.addScript({src:"https://cdn-au.pagesense.io/js/yourrentalhomefinders/14574dedc7ea4fed9f16b7fea65d59f6.js"})}catch(e){c.revealPage()}}}();</script>
   <title>SEO &amp; Search Visibility — Bare Bayside Labs Blog</title>
   <meta name="description" content="Local SEO, Google rankings, and getting found by customers searching for your services. From Bare Bayside Labs.">
   <link rel="canonical" href="https://barebaysidelabs.com/pages/blog/seo/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/redesign.css?v=51">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -27,17 +19,6 @@
   <meta name="twitter:title" content="SEO &amp; Search Visibility — Bare Bayside Labs Blog">
   <meta name="twitter:description" content="Local SEO, Google rankings, and getting found by customers searching for your services. From Bare Bayside Labs.">
   <meta name="twitter:image" content="https://barebaysidelabs.com/assets/images/blog/cat-seo.jpg">
-  <style>
-  /* category boxes -> swap-view */
-  .catgroup{display:none}
-  .catgroup.show{display:block}
-  .cat-boxes.hide{display:none}
-  .subback{display:none;align-items:center;gap:9px;background:none;border:0;cursor:pointer;
-    font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
-    color:var(--accent);margin-bottom:26px;padding:0}
-  .subback.show{display:inline-flex}
-  .subback .ar{font-size:16px;line-height:1}
-  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,434 +64,98 @@
     }
   }
   </script>
-</head>
-<body>
-<div class="grain"></div>
+<link rel="stylesheet" href="/assets/newlook/fonts/bbl-display.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#060B16;--black:#03060C;--gold:#FFB62D;--green:#39FF14;--body:#E8EEF6;--muted:#A9B6C8;--glass:rgba(10,20,34,.62);--edge:rgba(140,220,255,.2)}
+*{box-sizing:border-box}
+html,body{margin:0;color:#fff;font:17px/1.65 'Red Hat Text',system-ui,sans-serif;overflow-x:clip;
+  background:radial-gradient(1200px 700px at 85% 20%,rgba(255,182,45,.07),transparent 60%),radial-gradient(900px 600px at 10% 70%,rgba(56,189,248,.06),transparent 60%),var(--night)}
+a{color:inherit}
+h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;margin:0;line-height:1.14}
+.nav{position:fixed;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:26px;padding:16px clamp(16px,4vw,56px)}
+.nav::before{content:"";position:absolute;inset:0 0 -34px 0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:linear-gradient(180deg,rgba(6,11,22,.7) 0%,rgba(6,11,22,.38) 55%,rgba(6,11,22,0) 100%);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  -webkit-mask-image:linear-gradient(180deg,#000 45%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent)}
+.nav.solid::before{opacity:1}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'BBL Display','Red Hat Display',sans-serif;font-size:17px;letter-spacing:.04em}
+.brand img{width:34px;height:34px;object-fit:contain}
+.brand b{font-weight:500;color:var(--gold)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;align-items:center}
+.links a{color:var(--body);text-decoration:none}.links a.on,.links a:hover{color:#fff}
+.links .cta{background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:9px 16px;box-shadow:0 0 22px rgba(255,182,45,.4)}
+.btn{display:inline-block;background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:13px 22px;text-decoration:none;box-shadow:0 0 28px rgba(255,182,45,.45)}
+.lnk{font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.wrap{width:min(1180px,calc(100vw - 48px));margin:0 auto}
+.kicker{font-size:14px;color:var(--gold)}
+/* the header: the title ON the picture; the picture fades into the page below */
+.cover{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--night) 0%,rgba(6,11,22,.82) 22%,rgba(6,11,22,.25) 55%,rgba(6,11,22,.05) 75%),
+  linear-gradient(90deg,rgba(6,11,22,.75) 0%,rgba(6,11,22,.25) 45%,rgba(6,11,22,0) 70%)}
+.cover .wrap{position:relative;z-index:2;padding:0 0 64px}
+.cover h1{font-size:clamp(36px,4.6vw,64px);max-width:900px;text-shadow:0 2px 24px rgba(0,0,0,.8),0 0 30px rgba(255,190,80,.25)}
+.cover .meta{margin-top:18px;color:var(--body);font-size:15px;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.cover .meta b{color:var(--gold);font-weight:500}
+.cover .stand{max-width:640px;margin-top:16px;font-size:19px;color:var(--body);text-shadow:0 1px 10px rgba(0,0,0,.9)}
+/* Edward 2026-12-18: "the account should be like… sign in… So we can have a sign in button". The customer member
+   zone (account.barebaysidelabs.com): a quiet outlined button beside the gold Free snapshot */
+.links .signin{border:1px solid rgba(255,255,255,.38);border-radius:10px;padding:8px 15px}
+.links .signin:hover{border-color:var(--gold);color:var(--gold)}
+.footer{margin-top:90px;padding:60px clamp(16px,4vw,56px) 34px;background:linear-gradient(180deg,rgba(3,6,12,0),var(--black) 40%)}
+.footer .bottom{max-width:1180px;margin:0 auto;padding-top:18px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}
+@media (max-width:900px){.links{display:none}}
+@media (max-width:760px){.cover{min-height:78vh}.cover .wrap{padding-bottom:40px}.wrap{width:calc(100vw - 32px)}}
 
-<!-- NAV -->
-<nav class="nav">
-  <div class="nav-pill">
-    <a href="/" class="brand" aria-label="Bare Bayside Labs home"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/pages/services/">Services</a>
-      <a href="/pages/how-it-works/">How it works</a>
-      <a href="/pages/results/">Results</a>
-      <a href="/pages/about/">About</a>
-      <a href="/pages/blog/" class="active">Blog</a>
-      <a href="/pages/faq/">FAQ</a>
-      <a href="https://account.barebaysidelabs.com/">Account</a>
-      <a href="/pages/competitor-intel/#free-snapshot" class="nav-cta">Free snapshot</a>
-    </div>
-    <button class="burger" onclick="document.querySelector('.mobile').classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+.cover{min-height:min(80vh,760px)}
+.cover .act{margin-top:24px;display:flex;gap:22px;align-items:center}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:10px auto 22px}
+.intro h2{font-size:clamp(28px,2.7vw,38px)}
+.intro p{color:var(--muted);max-width:520px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile,.card{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;border:1px solid var(--edge);aspect-ratio:4/3;background:#0b1220}
+.tile img,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img,.card:hover img{transform:scale(1.05)}
+.tile::after,.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,11,22,.94) 0%,rgba(6,11,22,.55) 45%,rgba(6,11,22,.05) 80%)}
+.tile span,.card span{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 18px 16px}
+.tile b{display:block;font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:400;font-size:22px}
+.tile span{font-size:14px;color:var(--body);line-height:1.45}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.card b{display:block;font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:400;font-size:21px;line-height:1.2;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.card i{display:block;font-style:normal;font-size:14.5px;color:var(--body);margin-top:6px;line-height:1.45}
+.card.big{grid-column:span 2;aspect-ratio:auto;min-height:100%}
+.card.big b{font-size:30px}
+section{margin-top:70px}
+@media (max-width:900px){.tiles{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2;aspect-ratio:16/9}}
+@media (max-width:560px){.tiles,.cards{grid-template-columns:1fr}.card.big{grid-column:auto}.intro{flex-direction:column;align-items:start}}
+</style>
+<style>.nlfoot{position:relative;z-index:1;margin-top:60px;padding:46px clamp(16px,4vw,56px) 30px;background:linear-gradient(180deg,rgba(3,6,12,0),#03060C 40%)}.nlfoot .fnav{max-width:1180px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:10px 24px}.nlfoot .fnav a{color:#A9B6C8;text-decoration:none;font-size:15px}.nlfoot .fnav a:hover{color:#FFB62D}.nlfoot .fb{max-width:1180px;margin:0 auto;padding-top:16px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}</style></head><body>
+<nav class="nav"><a class="brand" href="/"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a><div class="links"><a href="/">Home</a><a href="/pages/services/">Services</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/" class="on">Blog</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/" class="signin">Sign in</a><a href="/pages/competitor-intel/#snapshot" class="cta">Free snapshot</a></div></nav>
+<header class="cover">
+  <img src="/assets/images/blog/cat-seo.jpg" alt="">
+  <div class="wrap">
+    <span class="kicker">The lab notes · 16 articles</span>
+    <h1>SEO</h1>
+    <p class="stand">Local SEO, Google rankings, and getting found by customers searching for your services.</p>
+    <div class="act"><a class="btn" href="#all">Read the articles</a><a class="lnk" href="/pages/blog/">All topics</a></div>
   </div>
-</nav>
-<div class="mobile">
-  <a href="/" onclick="this.parentElement.classList.remove('open')">Home</a>
-  <a href="/pages/services/" onclick="this.parentElement.classList.remove('open')">Services</a>
-  <a href="/pages/how-it-works/" onclick="this.parentElement.classList.remove('open')">How it works</a>
-  <a href="/pages/results/" onclick="this.parentElement.classList.remove('open')">Results</a>
-  <a href="/pages/about/" onclick="this.parentElement.classList.remove('open')">About</a>
-  <a href="/pages/blog/" onclick="this.parentElement.classList.remove('open')">Blog</a>
-  <a href="/pages/faq/" onclick="this.parentElement.classList.remove('open')">FAQ</a>
-  <a href="https://account.barebaysidelabs.com/">Account</a>
-  <a href="/pages/competitor-intel/#free-snapshot" class="cta-m" onclick="this.parentElement.classList.remove('open')">Get your free snapshot</a>
+</header>
+<div class="wrap">
+  <section id="all" style="margin-top:20px">
+    <div class="cards"><a class="card" href="/pages/blog/how-google-ranks-local-businesses/"><img src="/assets/images/blog/blog-how-google-ranks-local-businesses.jpg" alt="" loading="lazy"><span><b>How Google ranks local businesses</b><i>Relevance, distance, prominence — the three factors that decide it, and what you can control.</i></span></a><a class="card" href="/pages/blog/seo-for-small-business-2026/"><img src="/assets/images/blog/blog-seo-for-small-business-2026.jpg" alt="" loading="lazy"><span><b>SEO for small business in 2026</b><i>Get found on Google and in AI search — the fundamentals plus the AI piece most businesses ignore.</i></span></a><a class="card" href="/pages/blog/google-business-profile/"><img src="/assets/images/blog/blog-google-business-profile.jpg" alt="" loading="lazy"><span><b>Google Business Profile: how to set it up properly</b><i>Your GBP is the single most important thing for local search. Here&#x27;s how to set it up so customers can find you.</i></span></a><a class="card" href="/pages/blog/local-seo-checklist/"><img src="/assets/images/blog/blog-local-seo-checklist.jpg" alt="" loading="lazy"><span><b>The local SEO checklist: 14 things that move the needle</b><i>Skip the 100-point lists. Here are the 14 local SEO fixes that actually change your ranking — in priority order.</i></span></a><a class="card" href="/pages/blog/service-area-on-your-site/"><img src="/assets/images/blog/blog-service-area-on-your-site.jpg" alt="" loading="lazy"><span><b>Adding your service area to your site — the right way</b><i>How to show your service area on your website properly — and why the Google Business Profile service-area field is not a ranking lever.</i></span></a><a class="card" href="/pages/blog/what-is-schema-markup/"><img src="/assets/images/blog/blog-what-is-schema-markup.jpg" alt="" loading="lazy"><span><b>What is schema markup?</b><i>Plain-English guide with examples — what it does, what it doesn&#x27;t, and why AI search cares.</i></span></a><a class="card" href="/pages/blog/website-not-showing-on-google/"><img src="/assets/images/blog/blog-website-not-showing-on-google.jpg" alt="" loading="lazy"><span><b>Why your website isn&#x27;t showing up on Google (5 common reasons)</b><i>It&#x27;s almost never bad luck. One of 5 specific causes is killing your visibility — and they&#x27;re all diagnosable in 30 minutes. Here&#x27;s the order to check.</i></span></a><a class="card" href="/pages/blog/suburb-page-that-ranks/"><img src="/assets/images/blog/blog-suburb-page-that-ranks.jpg" alt="" loading="lazy"><span><b>Writing a suburb page that ranks - and doesn&#x27;t sound fake</b><i>The core local-SEO skill: writing a genuine suburb page with real local content that ranks - not a doorway page Google will penalise.</i></span></a><a class="card" href="/pages/blog/building-suburb-pages/"><img src="/assets/images/blog/blog-building-suburb-pages.jpg" alt="" loading="lazy"><span><b>Building suburb pages that rank — examples, pros &amp; cons</b><i>The bigger-picture guide: how many suburb pages to build, which suburbs to target, what goes on each one, and how to link them together without risking a Google penalty.</i></span></a><a class="card" href="/pages/blog/fast-site-consistent-details/"><img src="/assets/images/blog/blog-fast-site-consistent-details.jpg" alt="" loading="lazy"><span><b>Keeping your site fast &amp; your details consistent</b><i>Speed and consistent name/address/phone basics that quietly protect your local ranking - explained for non-technical owners.</i></span></a><a class="card" href="/pages/blog/how-to-show-up-in-ai-search/"><img src="/assets/images/blog/blog-how-to-show-up-in-ai-search.jpg" alt="" loading="lazy"><span><b>How to show up in AI search</b><i>Getting named by ChatGPT, Google AI, and Perplexity — there&#x27;s no secret button, just this.</i></span></a><a class="card" href="/pages/blog/ai-search-visibility/"><img src="/assets/images/blog/blog-ai-search-visibility.jpg" alt="" loading="lazy"><span><b>How to make your business appear in AI search results</b><i>ChatGPT, Google AI Overviews, and Perplexity are changing how people find local businesses. Here&#x27;s how to make sure they mention yours.</i></span></a><a class="card" href="/pages/blog/answers-page-ai-will-quote/"><img src="/assets/images/blog/blog-answers-page-ai-will-quote.jpg" alt="" loading="lazy"><span><b>Building an answers page AI will quote</b><i>How to build a plain-English answers page structured so ChatGPT, Gemini, and Google&#x27;s AI quote your local business — and why your own website is only half the job.</i></span></a><a class="card" href="/pages/blog/mentions-that-build-ai-trust/"><img src="/assets/images/blog/blog-mentions-that-build-ai-trust.jpg" alt="" loading="lazy"><span><b>The mentions that make AI trust a local business</b><i>The off-site mentions and citations that build the authority AI looks for before recommending a local business — including the Bing Places fix most businesses miss.</i></span></a><a class="card" href="/pages/blog/video-review-proof-for-ai/"><img src="/assets/images/blog/blog-video-review-proof-for-ai.jpg" alt="" loading="lazy"><span><b>Simple videos &amp; review proof that feed AI search</b><i>How short video and visible review proof surface in AI answers — and the easy way to start producing both.</i></span></a><a class="card" href="/pages/blog/ecommerce-getting-found/"><img src="/assets/images/blog/blog-ecommerce-getting-found.jpg" alt="" loading="lazy"><span><b>Getting your online store found</b><i>Where to actually spend effort to get a store found — category pages, product data, free listings, marketplaces and AI shopping.</i></span></a></div>
+  </section>
+  <section>
+    <div class="intro"><h2>Other topics</h2><p>More from the lab notes.</p></div>
+    <div class="tiles"><a class="tile" href="/pages/blog/automation/"><img src="/assets/images/blog/cat-automation.jpg" alt=""><span><b>Automation</b>CRM setup, email automation, follow-up systems, and workflow guides for small business.</span></a><a class="tile" href="/pages/blog/local-marketing/"><img src="/assets/images/blog/cat-local-marketing.jpg" alt=""><span><b>Marketing</b>Ad strategies, Google reviews, and the marketing channels that work for tradies and service businesses.</span></a><a class="tile" href="/pages/blog/sales-data/"><img src="/assets/images/blog/cat-sales-data.jpg" alt=""><span><b>Sales &amp; Data</b>Sales psychology, tracking, attribution, and the tools that tie everything together.</span></a></div>
+  </section>
 </div>
-
-<!-- DARK HERO -->
-<section class="blog-hero has-video" style="--accent:#D6890C">
-  <div class="blog-hero-media"><video autoplay muted loop playsinline poster="/assets/images/hero-guesswork-to-evidence.jpg"><source src="/assets/videos/hero-background.mp4" type="video/mp4"></video></div>
-  <div class="wrap">
-    <nav class="article-crumb" aria-label="Breadcrumb">
-      <a href="/pages/blog/">Blog</a><span class="sep">/</span><span>SEO</span>
-    </nav>
-    <span class="eyebrow"><span class="dot"></span>SEO &amp; Search Visibility</span>
-    <h1>SEO &amp; Search Visibility</h1>
-    <p>Local SEO, Google rankings, and getting found by customers searching for your services.</p>
-  </div>
-</section>
-
-<!-- ARTICLE GRID -->
-<section class="blog-sec">
-  <div class="wrap">
-    <div class="catwrap" style="--accent:#D6890C;display:block">
-      <div class="cat-main">
-        <div class="bcats cat-boxes">
-      <a href="#sub-1" class="bcat" style="--accent:#D6890C">
-        <img src="/assets/images/blog/blog-how-google-ranks-local-businesses.jpg" alt="" fetchpriority="high">
-        <div class="bcat-count">5</div>
-        <div class="bcat-name">Local SEO &amp; Google Business Profile</div>
-        <p class="bcat-desc">Show up in the map pack and 'near me' searches.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      <a href="#sub-2" class="bcat" style="--accent:#D6890C">
-        <img src="/assets/images/blog/blog-what-is-schema-markup.jpg" alt="" loading="lazy" decoding="async">
-        <div class="bcat-count">5</div>
-        <div class="bcat-name">Website &amp; location pages</div>
-        <p class="bcat-desc">On-page and location pages that actually rank.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      <a href="#sub-3" class="bcat" style="--accent:#D6890C">
-        <img src="/assets/images/blog/blog-how-to-show-up-in-ai-search.jpg" alt="" loading="lazy" decoding="async">
-        <div class="bcat-count">5</div>
-        <div class="bcat-name">AI search (getting cited)</div>
-        <p class="bcat-desc">Get named by ChatGPT, Google AI and Perplexity.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      <a href="#sub-4" class="bcat" style="--accent:#D6890C">
-        <img src="/assets/images/blog/blog-ecommerce-getting-found.jpg" alt="" loading="lazy" decoding="async">
-        <div class="bcat-count">1</div>
-        <div class="bcat-name">E-commerce &amp; online stores</div>
-        <p class="bcat-desc">Getting your online store found on Google, marketplaces and AI shopping.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      </div>
-        <button class="subback" type="button"><span class="ar">←</span> All Seo</button>
-        <section id="sub-1" class="catgroup">
-          <div class="blog-sec-h"><h2>Local SEO &amp; Google Business Profile</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/how-google-ranks-local-businesses/" class="bcard reveal" style="--accent:#D6890C">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-how-google-ranks-local-businesses.jpg" alt="How Google ranks local businesses" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">3</div>
-            <div class="bcard-lab">RANKING FACTORS</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">SEO · 10 min read</div>
-              <h3>How Google ranks local businesses</h3>
-              <p>Relevance, distance, prominence — the three factors that decide it, and what you can control.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/seo-for-small-business-2026/" class="bcard reveal" style="--accent:#D6890C">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-seo-for-small-business-2026.jpg" alt="SEO for small business in 2026" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">SEO</div>
-            <div class="bcard-lab">2026 PLAYBOOK</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">SEO · 16 min read</div>
-              <h3>SEO for small business in 2026</h3>
-              <p>Get found on Google and in AI search — the fundamentals plus the AI piece most businesses ignore.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/google-business-profile/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-google-business-profile.jpg" alt="Glowing map pin with a holographic business-profile card and orbiting stars" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">GBP</div>
-            <div class="bcard-lab">SETUP GUIDE STEP BY STEP</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 6 MIN READ</div>
-          <h3>Google Business Profile: how to set it up properly</h3>
-          <p>Your GBP is the single most important thing for local search. Here's how to set it up so customers can find you.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/local-seo-checklist/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-local-seo-checklist.jpg" alt="Local SEO checklist with golden ranking markers on a map" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">10</div>
-            <div class="bcard-lab">FIXES YOU CAN DO THIS WEEK</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO</div>
-          <h3>The local SEO checklist: 14 things that move the needle</h3>
-          <p>Skip the 100-point lists. Here are the 14 local SEO fixes that actually change your ranking — in priority order.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/service-area-on-your-site/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-service-area-on-your-site.jpg" alt="Digital map with service-area pins and a website wireframe — showing where to list your coverage for local SEO" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">MYTH</div>
-            <div class="bcard-lab">THE SERVICE-AREA RANK MYTH</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 5 min read</div>
-          <h3>Adding your service area to your site — the right way</h3>
-          <p>How to show your service area on your website properly — and why the Google Business Profile service-area field is not a ranking lever.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-        <section id="sub-2" class="catgroup">
-          <div class="blog-sec-h"><h2>Website &amp; location pages</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/what-is-schema-markup/" class="bcard reveal" style="--accent:#D6890C">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-what-is-schema-markup.jpg" alt="What is schema markup?" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">{ }</div>
-            <div class="bcard-lab">SCHEMA, EXPLAINED</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">SEO · 7 min read</div>
-              <h3>What is schema markup?</h3>
-              <p>Plain-English guide with examples — what it does, what it doesn't, and why AI search cares.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/website-not-showing-on-google/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-website-not-showing-on-google.jpg" alt="Search bar with empty results — site missing from Google" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">5</div>
-            <div class="bcard-lab">REASONS YOU'RE INVISIBLE</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 7 min read</div>
-          <h3>Why your website isn't showing up on Google (5 common reasons)</h3>
-          <p>It's almost never bad luck. One of 5 specific causes is killing your visibility — and they're all diagnosable in 30 minutes. Here's the order to check.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/suburb-page-that-ranks/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-suburb-page-that-ranks.jpg" alt="Holographic local map with glowing location pins above a dark lab bench — ranking in nearby suburbs" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">RANK</div>
-            <div class="bcard-lab">NOT A DOORWAY PAGE</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 6 min read</div>
-          <h3>Writing a suburb page that ranks - and doesn't sound fake</h3>
-          <p>The core local-SEO skill: writing a genuine suburb page with real local content that ranks - not a doorway page Google will penalise.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/building-suburb-pages/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-building-suburb-pages.jpg" alt="Holographic city grid with glowing suburb clusters above a dark lab bench — building location pages that rank" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">SCALE</div>
-            <div class="bcard-lab">SUBURB PAGES, SAFELY</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 6 min read</div>
-          <h3>Building suburb pages that rank — examples, pros &amp; cons</h3>
-          <p>The bigger-picture guide: how many suburb pages to build, which suburbs to target, what goes on each one, and how to link them together without risking a Google penalty.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/fast-site-consistent-details/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-fast-site-consistent-details.jpg" alt="Speed gauge and business listing icons on a dark lab surface — site speed and NAP consistency for local SEO" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">NAP</div>
-            <div class="bcard-lab">FAST SITE, CONSISTENT DETAILS</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 5 min read</div>
-          <h3>Keeping your site fast &amp; your details consistent</h3>
-          <p>Speed and consistent name/address/phone basics that quietly protect your local ranking - explained for non-technical owners.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-        <section id="sub-3" class="catgroup">
-          <div class="blog-sec-h"><h2>AI search (getting cited)</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/how-to-show-up-in-ai-search/" class="bcard reveal" style="--accent:#D6890C">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-how-to-show-up-in-ai-search.jpg" alt="How to show up in AI search" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">AI</div>
-            <div class="bcard-lab">GET CITED</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">SEO · 10 min read</div>
-              <h3>How to show up in AI search</h3>
-              <p>Getting named by ChatGPT, Google AI, and Perplexity — there's no secret button, just this.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/ai-search-visibility/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-ai-search-visibility.jpg" alt="Holographic search bar with a glowing brain inside, golden result cards streaming outward" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">AI</div>
-            <div class="bcard-lab">SEARCH VISIBILITY</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO</div>
-          <h3>How to make your business appear in AI search results</h3>
-          <p>ChatGPT, Google AI Overviews, and Perplexity are changing how people find local businesses. Here's how to make sure they mention yours.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/answers-page-ai-will-quote/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-answers-page-ai-will-quote.jpg" alt="Glowing AI interface with structured question-and-answer panels above a dark lab bench — building an answers page AI will quote" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">AI</div>
-            <div class="bcard-lab">A PAGE IT'LL QUOTE</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 7 min read</div>
-          <h3>Building an answers page AI will quote</h3>
-          <p>How to build a plain-English answers page structured so ChatGPT, Gemini, and Google's AI quote your local business — and why your own website is only half the job.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/mentions-that-build-ai-trust/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-mentions-that-build-ai-trust.jpg" alt="Glowing citation network above a dark lab bench — the mentions that make AI trust a local business" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">TRUST</div>
-            <div class="bcard-lab">THE MENTIONS AI LOOKS FOR</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 5 min read</div>
-          <h3>The mentions that make AI trust a local business</h3>
-          <p>The off-site mentions and citations that build the authority AI looks for before recommending a local business — including the Bing Places fix most businesses miss.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/video-review-proof-for-ai/" class="bcard reveal" style="--accent:#D6890C">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-video-review-proof-for-ai.jpg" alt="Holographic play button and star ratings glowing above a dark lab bench — video and review proof for AI search" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">VIDEO</div>
-            <div class="bcard-lab">PROOF AI SURFACES</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">SEO · 7 min read</div>
-          <h3>Simple videos &amp; review proof that feed AI search</h3>
-          <p>How short video and visible review proof surface in AI answers — and the easy way to start producing both.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-        <section id="sub-4" class="catgroup">
-          <div class="blog-sec-h"><h2>E-commerce &amp; online stores</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/ecommerce-getting-found/" class="bcard reveal" style="--accent:#D6890C">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-ecommerce-getting-found.jpg" alt="Getting your online store found" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">STORE</div>
-                <div class="bcard-lab">GET FOUND</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">SEO · 7 min read</div>
-              <h3>Getting your online store found</h3>
-              <p>Where to actually spend effort to get a store found — category pages, product data, free listings, marketplaces and AI shopping.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          </div>
-        </section>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="blog-sec">
-  <div class="wrap">
-    <div class="article-cta reveal" style="--accent:#0E9C6E">
-      <div class="ck">Want help?</div>
-      <h3>Done reading. Ready to build.</h3>
-      <p>Get a free competitor snapshot — one of your rivals scored across 8 channels, in plain English. 48 hours, no card, no call.</p>
-      <a href="/pages/competitor-intel/#free-snapshot" class="btn btn-accent">Get your free snapshot<span class="ic">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <div class="brand"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></div>
-        <p class="footer-desc">Marketing intelligence for local businesses. We run the tests, score your rivals, and hand you the evidence.</p>
-      </div>
-      <div><h5>Products</h5><ul>
-        <li><a href="/pages/products/competitor-intel-report/">Competitor Intelligence</a></li>
-        <li><a href="/pages/services/">Intelligence Reports</a></li>
-        <li><a href="/pages/services/">Marketing Systems</a></li>
-        <li><a href="/pages/services/">Strategy Sessions</a></li>
-      </ul></div>
-      <div><h5>Company</h5><ul>
-        <li><a href="/pages/about/">About</a></li>
-        <li><a href="/pages/results/">Results</a></li>
-        <li><a href="/pages/how-it-works/">How it works</a></li>
-        <li><a href="/pages/contact/">Contact</a></li>
-      </ul></div>
-      <div><h5>Resources</h5><ul>
-        <li><a href="/pages/blog/">Blog</a></li>
-        <li><a href="/strategy/">Free strategy tool</a></li>
-        <li><a href="/pages/faq/">FAQ</a></li>
-      </ul></div>
-    </div>
-    <div class="footer-bottom">
-      <div class="c">© 2026 Bare Bayside Labs. All rights reserved.</div>
-      <div class="c">Marketing systems that run without you.</div>
-    </div>
-  </div>
-</footer>
-
-<script>
-if(location.search.indexOf('still')>-1){
-  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
-}else{
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-}
-</script>
-<script>/* category swap-view */
-(function(){
-  var boxes=document.querySelector('.cat-boxes');
-  if(!boxes)return;
-  var groups=[].slice.call(document.querySelectorAll('.catgroup'));
-  var back=document.querySelector('.subback');
-  function open(id){
-    var hit=false;
-    groups.forEach(function(g){var on=g.id===id;g.classList.toggle('show',on);
-      if(on){hit=true;g.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});}});
-    if(!hit){return close();}
-    boxes.classList.add('hide');back.classList.add('show');window.scrollTo(0,0);
-  }
-  function close(){
-    groups.forEach(function(g){g.classList.remove('show')});
-    boxes.classList.remove('hide');back.classList.remove('show');
-    if(location.hash)history.replaceState(null,'',location.pathname);
-  }
-  boxes.querySelectorAll('.bcat').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();var id=a.getAttribute('href').slice(1);
-      history.replaceState(null,'','#'+id);open(id);});
-  });
-  if(back)back.addEventListener('click',function(e){e.preventDefault();close();});
-  if(location.hash)open(location.hash.slice(1));
-})();
-</script>
+<footer class="nlfoot" id="footer"><div class="fnav"><a href="/pages/services/">Services</a><a href="/pages/competitor-intel/">Free snapshot</a><a href="/pages/products/competitor-intel-report/">Competitor report</a><a href="/pages/products/full-lab-setup/">Full Lab Setup</a><a href="/pages/deliver/">Deliver</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/">Blog</a><a href="/pages/about/">About</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/">Sign in</a></div><div class="fb"><span>© 2026 Bare Bayside Labs. All rights reserved.</span><span>Marketing systems that run without you.</span></div></footer>
+<script>const nav=document.querySelector('.nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});</script>
 <div data-bbl-chat data-site="bbl" data-endpoint="https://siteagent-7006497428.development.catalystserverless.com.au/server/site_agent/"></div>
 <script src="/js/bbl-chat.js?v=1" defer></script>
-</body>
-</html>
+<script src="/js/bbl-contact.js" defer></script>
+<script src="/js/bbl-nav.js?v=2" defer></script>
+</body></html>

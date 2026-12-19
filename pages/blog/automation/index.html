@@ -1,18 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
   <!-- Zoho PageSense (smart code) -->
   <script id="pagesenseCode">!function(){var e="1.0",t=document,a=window,n="zps-page-screen",r=t.head||t.getElementsByTagName("head")[0],i=t.getElementById("pagesenseCode");if(!t.getElementById(n)){var o=t.createElement("style");o.type="text/css",o.id=n;var s="body { background: transparent !important; opacity: 0 !important; visibility: hidden !important; } html { opacity: 0 !important; visibility: hidden !important; }";o.styleSheet?o.styleSheet.cssText=s:o.appendChild(t.createTextNode(s)),r.firstChild?r.insertBefore(o,r.firstChild):r.appendChild(o),a._ps_conf={};var c={addScript:function(e){try{var n=t.createElement("script");if(n.type="text/javascript",n.async=!0,e.src?n.src=e.src:e.text&&(void 0!==n.text?n.text=e.text:n.appendChild(t.createTextNode(e.text))),i&&i.getAttribute){var o=i.getAttribute("nonce");o&&n.setAttribute("nonce",o)}n.onload=n.onreadystatechange=function(){this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState||(n.onload=n.onreadystatechange=null,a._ps_conf&&a._ps_conf.pauseRenderForManualActivation?clearTimeout(d):c.revealPage())},n.onerror=function(){c.revealPage()},r.appendChild(n)}catch(e){throw c.revealPage(),e}},revealPage:function(){var e=t.getElementById(n);e&&e.parentNode&&e.parentNode.removeChild(e)}},d=setTimeout((function(){c.revealPage()}),1e4),p=c.revealPage;c.revealPage=function(){clearTimeout(d),p()};try{a._ps_conf&&a._ps_conf.pauseRenderForManualActivation&&(a.pagesense=a.pagesense||[],a.pagesense.push=function(e){e&&"activate"==e[0]&&c&&c.revealPage()}),a._ps_conf?a._ps_conf.version=e:a._ps_conf={version:e},c.addScript({src:"https://cdn-au.pagesense.io/js/yourrentalhomefinders/14574dedc7ea4fed9f16b7fea65d59f6.js"})}catch(e){c.revealPage()}}}();</script>
   <title>Automation &amp; Zoho Guides — Bare Bayside Labs Blog</title>
   <meta name="description" content="CRM setup, email automation, follow-up systems, and workflow guides for small business. Practical Zoho how-tos from Bare Bayside Labs.">
   <link rel="canonical" href="https://barebaysidelabs.com/pages/blog/automation/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/redesign.css?v=51">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -27,17 +19,6 @@
   <meta name="twitter:title" content="Automation &amp; Zoho Guides — Bare Bayside Labs Blog">
   <meta name="twitter:description" content="CRM setup, email automation, follow-up systems, and workflow guides for small business. Practical Zoho how-tos from Bare Bayside Labs.">
   <meta name="twitter:image" content="https://barebaysidelabs.com/assets/images/og-default.jpg">
-  <style>
-  /* category boxes -> swap-view */
-  .catgroup{display:none}
-  .catgroup.show{display:block}
-  .cat-boxes.hide{display:none}
-  .subback{display:none;align-items:center;gap:9px;background:none;border:0;cursor:pointer;
-    font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
-    color:var(--accent);margin-bottom:26px;padding:0}
-  .subback.show{display:inline-flex}
-  .subback .ar{font-size:16px;line-height:1}
-  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,446 +64,98 @@
     }
   }
   </script>
-</head>
-<body>
-<div class="grain"></div>
+<link rel="stylesheet" href="/assets/newlook/fonts/bbl-display.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#060B16;--black:#03060C;--gold:#FFB62D;--green:#39FF14;--body:#E8EEF6;--muted:#A9B6C8;--glass:rgba(10,20,34,.62);--edge:rgba(140,220,255,.2)}
+*{box-sizing:border-box}
+html,body{margin:0;color:#fff;font:17px/1.65 'Red Hat Text',system-ui,sans-serif;overflow-x:clip;
+  background:radial-gradient(1200px 700px at 85% 20%,rgba(255,182,45,.07),transparent 60%),radial-gradient(900px 600px at 10% 70%,rgba(56,189,248,.06),transparent 60%),var(--night)}
+a{color:inherit}
+h1,h2,h3{font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:300;margin:0;line-height:1.14}
+.nav{position:fixed;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:26px;padding:16px clamp(16px,4vw,56px)}
+.nav::before{content:"";position:absolute;inset:0 0 -34px 0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:linear-gradient(180deg,rgba(6,11,22,.7) 0%,rgba(6,11,22,.38) 55%,rgba(6,11,22,0) 100%);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  -webkit-mask-image:linear-gradient(180deg,#000 45%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent)}
+.nav.solid::before{opacity:1}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'BBL Display','Red Hat Display',sans-serif;font-size:17px;letter-spacing:.04em}
+.brand img{width:34px;height:34px;object-fit:contain}
+.brand b{font-weight:500;color:var(--gold)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;align-items:center}
+.links a{color:var(--body);text-decoration:none}.links a.on,.links a:hover{color:#fff}
+.links .cta{background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:9px 16px;box-shadow:0 0 22px rgba(255,182,45,.4)}
+.btn{display:inline-block;background:var(--gold);color:#120C02;font-weight:700;border-radius:10px;padding:13px 22px;text-decoration:none;box-shadow:0 0 28px rgba(255,182,45,.45)}
+.lnk{font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.wrap{width:min(1180px,calc(100vw - 48px));margin:0 auto}
+.kicker{font-size:14px;color:var(--gold)}
+/* the header: the title ON the picture; the picture fades into the page below */
+.cover{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--night) 0%,rgba(6,11,22,.82) 22%,rgba(6,11,22,.25) 55%,rgba(6,11,22,.05) 75%),
+  linear-gradient(90deg,rgba(6,11,22,.75) 0%,rgba(6,11,22,.25) 45%,rgba(6,11,22,0) 70%)}
+.cover .wrap{position:relative;z-index:2;padding:0 0 64px}
+.cover h1{font-size:clamp(36px,4.6vw,64px);max-width:900px;text-shadow:0 2px 24px rgba(0,0,0,.8),0 0 30px rgba(255,190,80,.25)}
+.cover .meta{margin-top:18px;color:var(--body);font-size:15px;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.cover .meta b{color:var(--gold);font-weight:500}
+.cover .stand{max-width:640px;margin-top:16px;font-size:19px;color:var(--body);text-shadow:0 1px 10px rgba(0,0,0,.9)}
+/* Edward 2026-12-18: "the account should be like… sign in… So we can have a sign in button". The customer member
+   zone (account.barebaysidelabs.com): a quiet outlined button beside the gold Free snapshot */
+.links .signin{border:1px solid rgba(255,255,255,.38);border-radius:10px;padding:8px 15px}
+.links .signin:hover{border-color:var(--gold);color:var(--gold)}
+.footer{margin-top:90px;padding:60px clamp(16px,4vw,56px) 34px;background:linear-gradient(180deg,rgba(3,6,12,0),var(--black) 40%)}
+.footer .bottom{max-width:1180px;margin:0 auto;padding-top:18px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}
+@media (max-width:900px){.links{display:none}}
+@media (max-width:760px){.cover{min-height:78vh}.cover .wrap{padding-bottom:40px}.wrap{width:calc(100vw - 32px)}}
 
-<!-- NAV -->
-<nav class="nav">
-  <div class="nav-pill">
-    <a href="/" class="brand" aria-label="Bare Bayside Labs home"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/pages/services/">Services</a>
-      <a href="/pages/how-it-works/">How it works</a>
-      <a href="/pages/results/">Results</a>
-      <a href="/pages/about/">About</a>
-      <a href="/pages/blog/" class="active">Blog</a>
-      <a href="/pages/faq/">FAQ</a>
-      <a href="https://account.barebaysidelabs.com/">Account</a>
-      <a href="/pages/competitor-intel/#free-snapshot" class="nav-cta">Free snapshot</a>
-    </div>
-    <button class="burger" onclick="document.querySelector('.mobile').classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+.cover{min-height:min(80vh,760px)}
+.cover .act{margin-top:24px;display:flex;gap:22px;align-items:center}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:10px auto 22px}
+.intro h2{font-size:clamp(28px,2.7vw,38px)}
+.intro p{color:var(--muted);max-width:520px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile,.card{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;border:1px solid var(--edge);aspect-ratio:4/3;background:#0b1220}
+.tile img,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img,.card:hover img{transform:scale(1.05)}
+.tile::after,.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,11,22,.94) 0%,rgba(6,11,22,.55) 45%,rgba(6,11,22,.05) 80%)}
+.tile span,.card span{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 18px 16px}
+.tile b{display:block;font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:400;font-size:22px}
+.tile span{font-size:14px;color:var(--body);line-height:1.45}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.card b{display:block;font-family:'BBL Display','Red Hat Display',sans-serif;font-weight:400;font-size:21px;line-height:1.2;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.card i{display:block;font-style:normal;font-size:14.5px;color:var(--body);margin-top:6px;line-height:1.45}
+.card.big{grid-column:span 2;aspect-ratio:auto;min-height:100%}
+.card.big b{font-size:30px}
+section{margin-top:70px}
+@media (max-width:900px){.tiles{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2;aspect-ratio:16/9}}
+@media (max-width:560px){.tiles,.cards{grid-template-columns:1fr}.card.big{grid-column:auto}.intro{flex-direction:column;align-items:start}}
+</style>
+<style>.nlfoot{position:relative;z-index:1;margin-top:60px;padding:46px clamp(16px,4vw,56px) 30px;background:linear-gradient(180deg,rgba(3,6,12,0),#03060C 40%)}.nlfoot .fnav{max-width:1180px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:10px 24px}.nlfoot .fnav a{color:#A9B6C8;text-decoration:none;font-size:15px}.nlfoot .fnav a:hover{color:#FFB62D}.nlfoot .fb{max-width:1180px;margin:0 auto;padding-top:16px;border-top:1px solid rgba(255,182,45,.3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6f7d90;font-size:14px}</style></head><body>
+<nav class="nav"><a class="brand" href="/"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></a><div class="links"><a href="/">Home</a><a href="/pages/services/">Services</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/" class="on">Blog</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/" class="signin">Sign in</a><a href="/pages/competitor-intel/#snapshot" class="cta">Free snapshot</a></div></nav>
+<header class="cover">
+  <img src="/assets/images/blog/cat-automation.jpg" alt="">
+  <div class="wrap">
+    <span class="kicker">The lab notes · 17 articles</span>
+    <h1>Automation</h1>
+    <p class="stand">CRM setup, email automation, follow-up systems, and workflow guides for small business.</p>
+    <div class="act"><a class="btn" href="#all">Read the articles</a><a class="lnk" href="/pages/blog/">All topics</a></div>
   </div>
-</nav>
-<div class="mobile">
-  <a href="/" onclick="this.parentElement.classList.remove('open')">Home</a>
-  <a href="/pages/services/" onclick="this.parentElement.classList.remove('open')">Services</a>
-  <a href="/pages/how-it-works/" onclick="this.parentElement.classList.remove('open')">How it works</a>
-  <a href="/pages/results/" onclick="this.parentElement.classList.remove('open')">Results</a>
-  <a href="/pages/about/" onclick="this.parentElement.classList.remove('open')">About</a>
-  <a href="/pages/blog/" onclick="this.parentElement.classList.remove('open')">Blog</a>
-  <a href="/pages/faq/" onclick="this.parentElement.classList.remove('open')">FAQ</a>
-  <a href="https://account.barebaysidelabs.com/">Account</a>
-  <a href="/pages/competitor-intel/#free-snapshot" class="cta-m" onclick="this.parentElement.classList.remove('open')">Get your free snapshot</a>
+</header>
+<div class="wrap">
+  <section id="all" style="margin-top:20px">
+    <div class="cards"><a class="card" href="/pages/blog/what-a-crm-costs/"><img src="/assets/images/blog/blog-what-a-crm-costs.jpg" alt="" loading="lazy"><span><b>What a CRM actually costs</b><i>Free to start, $14–45/mo once paying — weighed against what skipping one quietly costs you.</i></span></a><a class="card" href="/pages/blog/do-you-need-a-crm/"><img src="/assets/images/blog/blog-do-you-need-a-crm.jpg" alt="" loading="lazy"><span><b>Do you actually need a CRM?</b><i>Most small businesses overpay for CRMs they don&#x27;t use. Here&#x27;s how to tell if you actually need one (and which one).</i></span></a><a class="card" href="/pages/blog/crm-vs-spreadsheet/"><img src="/assets/images/blog/blog-crm-vs-spreadsheet.jpg" alt="" loading="lazy"><span><b>CRM vs spreadsheet: when to make the switch</b><i>The exact point at which a spreadsheet starts costing you money — and what to switch to instead.</i></span></a><a class="card" href="/pages/blog/zoho-crm-trades-setup/"><img src="/assets/images/blog/blog-zoho-crm-trades-setup.jpg" alt="" loading="lazy"><span><b>Zoho CRM for trades: the 30-minute setup</b><i>Don&#x27;t waste a week on CRM setup. Here&#x27;s the exact 30-minute configuration that gets a tradie tracking jobs in Zoho today.</i></span></a><a class="card" href="/pages/blog/marketing-automation-small-business/"><img src="/assets/images/blog/blog-marketing-automation-small-business.jpg" alt="" loading="lazy"><span><b>Marketing automation for small business</b><i>What it is, real examples, and what it actually costs — the complete guide for a local business.</i></span></a><a class="card" href="/pages/blog/drip-vs-triggered-emails/"><img src="/assets/images/blog/blog-drip-vs-triggered-emails.jpg" alt="" loading="lazy"><span><b>Drip vs triggered emails</b><i>Two words that sound the same. Here&#x27;s the difference — and which one you actually need.</i></span></a><a class="card" href="/pages/blog/five-follow-up-emails-to-automate/"><img src="/assets/images/blog/blog-five-follow-up-emails-to-automate.jpg" alt="" loading="lazy"><span><b>The 5 follow-up emails to automate</b><i>The five-email sequence that runs after every enquiry — with paste-ready templates and timing.</i></span></a><a class="card" href="/pages/blog/follow-up-journey-after-enquiry/"><img src="/assets/images/blog/blog-follow-up-journey-after-enquiry.jpg" alt="" loading="lazy"><span><b>What happens after someone enquires?</b><i>Map the path from enquiry to booked job — and find the gaps where leads quietly leak.</i></span></a><a class="card" href="/pages/blog/email-nurture-sequence-that-converts/"><img src="/assets/images/blog/blog-email-nurture-sequence-that-converts.jpg" alt="" loading="lazy"><span><b>How to build an email nurture sequence that actually converts</b><i>Most &quot;nurture&quot; sequences are five emails that say the same thing. The structure matters more than the writing. Here&#x27;s the 5-touch framework.</i></span></a><a class="card" href="/pages/blog/stop-losing-leads/"><img src="/assets/images/blog/blog-stop-losing-leads.jpg" alt="" loading="lazy"><span><b>How to stop losing leads: the automated follow-up system</b><i>80% of sales need 5 follow-ups but most businesses quit after 1. Here&#x27;s how to build a system using Zoho CRM that works while you sleep.</i></span></a><a class="card" href="/pages/blog/how-to-set-up-utm-tracking/"><img src="/assets/images/blog/blog-how-to-set-up-utm-tracking.jpg" alt="" loading="lazy"><span><b>How to set up UTM tracking (free)</b><i>Tiny free tags that tell you exactly which ad, post, or email sent each customer.</i></span></a><a class="card" href="/pages/blog/follow-up-quote-gone-quiet/"><img src="/assets/images/blog/blog-follow-up-quote-gone-quiet.jpg" alt="" loading="lazy"><span><b>Following up a quote that&#x27;s gone quiet</b><i>Most quiet quotes aren&#x27;t dead. The short, friendly sequence that wins a good share of them back.</i></span></a><a class="card" href="/pages/blog/how-to-track-lead-sources/"><img src="/assets/images/blog/blog-how-to-track-lead-sources.jpg" alt="" loading="lazy"><span><b>How to track where your leads actually come from</b><i>Most owners guess. The guesses are usually wrong. Three layers of tracking — ask, UTM, multi-touch — and the order to build them.</i></span></a><a class="card" href="/pages/blog/marketing-automation-vs-agency/"><img src="/assets/images/blog/blog-marketing-automation-vs-agency.jpg" alt="" loading="lazy"><span><b>Marketing automation vs hiring an agency</b><i>When automation you set up once is enough — and when an agency genuinely earns its fee.</i></span></a><a class="card" href="/pages/blog/what-to-automate-first/"><img src="/assets/images/blog/blog-what-to-automate-first.jpg" alt="" loading="lazy"><span><b>What should you automate first?</b><i>Too many things you could automate, no idea where to start. The seven to tackle first, in order.</i></span></a><a class="card" href="/pages/blog/how-to-automate-follow-up-emails/"><img src="/assets/images/blog/blog-how-to-automate-follow-up-emails.jpg" alt="" loading="lazy"><span><b>How to automate your follow-up emails</b><i>A step-by-step build: capture form, templates, trigger rules, timing, and a stop condition.</i></span></a><a class="card" href="/pages/blog/3-automations-every-local-business-needs/"><img src="/assets/images/blog/blog-3-automations-every-local-business-needs.jpg" alt="" loading="lazy"><span><b>3 automations every local business should set up first</b><i>Most owners try to automate everything at once. Three matter more than the other twenty — and only one is &quot;send a follow-up email.&quot; Build in this order.</i></span></a></div>
+  </section>
+  <section>
+    <div class="intro"><h2>Other topics</h2><p>More from the lab notes.</p></div>
+    <div class="tiles"><a class="tile" href="/pages/blog/local-marketing/"><img src="/assets/images/blog/cat-local-marketing.jpg" alt=""><span><b>Marketing</b>Ad strategies, Google reviews, and the marketing channels that work for tradies and service businesses.</span></a><a class="tile" href="/pages/blog/seo/"><img src="/assets/images/blog/cat-seo.jpg" alt=""><span><b>SEO</b>Local SEO, Google rankings, and getting found by customers searching for your services.</span></a><a class="tile" href="/pages/blog/sales-data/"><img src="/assets/images/blog/cat-sales-data.jpg" alt=""><span><b>Sales &amp; Data</b>Sales psychology, tracking, attribution, and the tools that tie everything together.</span></a></div>
+  </section>
 </div>
-
-<!-- DARK HERO -->
-<section class="blog-hero has-video" style="--accent:#0E9C6E">
-  <div class="blog-hero-media"><video autoplay muted loop playsinline poster="/assets/images/hero-guesswork-to-evidence.jpg"><source src="/assets/videos/hero-background.mp4" type="video/mp4"></video></div>
-  <div class="wrap">
-    <nav class="article-crumb"><a href="/pages/blog/">Blog</a><span class="sep">/</span><span>Automation</span></nav>
-    <span class="eyebrow"><span class="dot"></span>Automation</span>
-    <h1>Automation &amp; Zoho Guides</h1>
-    <p>CRM setup, email automation, follow-up systems, and workflow guides for small business. Practical steps you can implement this week.</p>
-  </div>
-</section>
-
-<!-- ARTICLE GRID -->
-<section class="blog-sec">
-  <div class="wrap">
-    <div class="catwrap" style="--accent:#0E9C6E;display:block">
-      <div class="cat-main">
-        <div class="bcats cat-boxes">
-      <a href="#sub-1" class="bcat" style="--accent:#0E9C6E">
-        <img src="/assets/images/blog/blog-what-a-crm-costs.jpg" alt="" fetchpriority="high">
-        <div class="bcat-count">4</div>
-        <div class="bcat-name">CRM basics</div>
-        <p class="bcat-desc">Do you need one — and how to set it up properly.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      <a href="#sub-2" class="bcat" style="--accent:#0E9C6E">
-        <img src="/assets/images/blog/blog-marketing-automation-small-business.jpg" alt="" loading="lazy" decoding="async">
-        <div class="bcat-count">6</div>
-        <div class="bcat-name">Follow-up &amp; nurture</div>
-        <p class="bcat-desc">Sequences that chase every lead for you.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      <a href="#sub-3" class="bcat" style="--accent:#0E9C6E">
-        <img src="/assets/images/blog/blog-how-to-set-up-utm-tracking.jpg" alt="" loading="lazy" decoding="async">
-        <div class="bcat-count">3</div>
-        <div class="bcat-name">Lead capture &amp; tracking</div>
-        <p class="bcat-desc">Catch every enquiry and see where it came from.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      <a href="#sub-4" class="bcat" style="--accent:#0E9C6E">
-        <img src="/assets/images/blog/blog-marketing-automation-vs-agency.jpg" alt="" loading="lazy" decoding="async">
-        <div class="bcat-count">4</div>
-        <div class="bcat-name">Workflows &amp; retention</div>
-        <p class="bcat-desc">Automate the admin and keep customers coming back.</p>
-        <span class="bcat-link">View articles →</span>
-      </a>
-      </div>
-        <button class="subback" type="button"><span class="ar">←</span> All Automation</button>
-        <section id="sub-1" class="catgroup">
-          <div class="blog-sec-h"><h2>CRM basics</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/what-a-crm-costs/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-what-a-crm-costs.jpg" alt="What a CRM actually costs" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">$</div>
-            <div class="bcard-lab">THE REAL COST</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 7 min read</div>
-              <h3>What a CRM actually costs</h3>
-              <p>Free to start, $14–45/mo once paying — weighed against what skipping one quietly costs you.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/do-you-need-a-crm/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-do-you-need-a-crm.jpg" alt="CRM contact card with glowing connection nodes" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">CRM?</div>
-            <div class="bcard-lab">HERE'S HOW TO KNOW</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation</div>
-          <h3>Do you actually need a CRM?</h3>
-          <p>Most small businesses overpay for CRMs they don't use. Here's how to tell if you actually need one (and which one).</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/crm-vs-spreadsheet/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-crm-vs-spreadsheet.jpg" alt="Spreadsheet vs CRM dashboard comparison in a lab setting" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">SPREADSHEET<br><span style="font-size:.55em;opacity:.7">VS</span><br>CRM</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation</div>
-          <h3>CRM vs spreadsheet: when to make the switch</h3>
-          <p>The exact point at which a spreadsheet starts costing you money — and what to switch to instead.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/zoho-crm-trades-setup/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-zoho-crm-trades-setup.jpg" alt="Zoho CRM dashboard configured for trades with glowing emerald pipeline stages" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">ZOHO</div>
-            <div class="bcard-lab">SETUP GUIDE FOR TRADIES</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation</div>
-          <h3>Zoho CRM for trades: the 30-minute setup</h3>
-          <p>Don't waste a week on CRM setup. Here's the exact 30-minute configuration that gets a tradie tracking jobs in Zoho today.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-        <section id="sub-2" class="catgroup">
-          <div class="blog-sec-h"><h2>Follow-up &amp; nurture</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/marketing-automation-small-business/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-marketing-automation-small-business.jpg" alt="Marketing automation for small business" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">AUTO</div>
-            <div class="bcard-lab">THE FULL GUIDE</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 16 min read</div>
-              <h3>Marketing automation for small business</h3>
-              <p>What it is, real examples, and what it actually costs — the complete guide for a local business.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/drip-vs-triggered-emails/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-drip-vs-triggered-emails.jpg" alt="Drip vs triggered emails" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">DRIP</div>
-            <div class="bcard-lab">VS TRIGGERED</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 7 min read</div>
-              <h3>Drip vs triggered emails</h3>
-              <p>Two words that sound the same. Here's the difference — and which one you actually need.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/five-follow-up-emails-to-automate/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-five-follow-up-emails-to-automate.jpg" alt="The 5 follow-up emails to automate" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">5</div>
-            <div class="bcard-lab">EMAILS, WRITTEN</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 10 min read</div>
-              <h3>The 5 follow-up emails to automate</h3>
-              <p>The five-email sequence that runs after every enquiry — with paste-ready templates and timing.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/follow-up-journey-after-enquiry/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-follow-up-journey-after-enquiry.jpg" alt="What happens after someone enquires?" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">5</div>
-            <div class="bcard-lab">STEPS TO BOOKED</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 7 min read</div>
-              <h3>What happens after someone enquires?</h3>
-              <p>Map the path from enquiry to booked job — and find the gaps where leads quietly leak.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/email-nurture-sequence-that-converts/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-email-nurture-sequence-that-converts.jpg" alt="Email envelope on emerald lab background" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">5</div>
-            <div class="bcard-lab">TOUCHES, 14 DAYS, 5 STAGES</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation · 8 min read</div>
-          <h3>How to build an email nurture sequence that actually converts</h3>
-          <p>Most "nurture" sequences are five emails that say the same thing. The structure matters more than the writing. Here's the 5-touch framework.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-<a href="/pages/blog/stop-losing-leads/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-stop-losing-leads.jpg" alt="Lab funnel with glowing green liquid — lead follow-up system" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">80%</div>
-            <div class="bcard-lab">OF SALES NEED 5+ FOLLOW-UPS</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation · 7 min read</div>
-          <h3>How to stop losing leads: the automated follow-up system</h3>
-          <p>80% of sales need 5 follow-ups but most businesses quit after 1. Here's how to build a system using Zoho CRM that works while you sleep.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-        <section id="sub-3" class="catgroup">
-          <div class="blog-sec-h"><h2>Lead capture &amp; tracking</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/how-to-set-up-utm-tracking/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-how-to-set-up-utm-tracking.jpg" alt="How to set up UTM tracking (free)" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">UTM</div>
-            <div class="bcard-lab">TRACK IT FREE</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 7 min read</div>
-              <h3>How to set up UTM tracking (free)</h3>
-              <p>Tiny free tags that tell you exactly which ad, post, or email sent each customer.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/follow-up-quote-gone-quiet/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-follow-up-quote-gone-quiet.jpg" alt="Following up a quote that&#x27;s gone quiet" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">QUIET</div>
-            <div class="bcard-lab">QUOTE REVIVAL</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 7 min read</div>
-              <h3>Following up a quote that's gone quiet</h3>
-              <p>Most quiet quotes aren't dead. The short, friendly sequence that wins a good share of them back.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/how-to-track-lead-sources/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-how-to-track-lead-sources.jpg" alt="UTM tracking pipeline routing leads to their sources" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">72%</div>
-            <div class="bcard-lab">CAN'T TRACE A SALE TO A SOURCE</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation · 7 min read</div>
-          <h3>How to track where your leads actually come from</h3>
-          <p>Most owners guess. The guesses are usually wrong. Three layers of tracking — ask, UTM, multi-touch — and the order to build them.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-        <section id="sub-4" class="catgroup">
-          <div class="blog-sec-h"><h2>Workflows &amp; retention</h2></div>
-          <div class="bgrid">
-          <a href="/pages/blog/marketing-automation-vs-agency/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-marketing-automation-vs-agency.jpg" alt="Marketing automation vs hiring an agency" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">VS</div>
-            <div class="bcard-lab">DIY OR AGENCY?</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 8 min read</div>
-              <h3>Marketing automation vs hiring an agency</h3>
-              <p>When automation you set up once is enough — and when an agency genuinely earns its fee.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/what-to-automate-first/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-what-to-automate-first.jpg" alt="What should you automate first?" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">7</div>
-            <div class="bcard-lab">TASKS TO AUTOMATE</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 10 min read</div>
-              <h3>What should you automate first?</h3>
-              <p>Too many things you could automate, no idea where to start. The seven to tackle first, in order.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-          <a href="/pages/blog/how-to-automate-follow-up-emails/" class="bcard reveal" style="--accent:#0E9C6E">
-            <div class="bcard-thumb">
-              <img src="/assets/images/blog/blog-how-to-automate-follow-up-emails.jpg" alt="How to automate your follow-up emails" loading="lazy" decoding="async">
-              <div class="bcard-ov">
-                <div class="bcard-stat">AUTO</div>
-            <div class="bcard-lab">FOLLOW-UPS</div>
-              </div>
-            </div>
-            <div class="bcard-body">
-              <div class="bcard-meta">Automation · 10 min read</div>
-              <h3>How to automate your follow-up emails</h3>
-              <p>A step-by-step build: capture form, templates, trigger rules, timing, and a stop condition.</p>
-              <span class="bcard-more">Read more →</span>
-            </div>
-          </a>
-<a href="/pages/blog/3-automations-every-local-business-needs/" class="bcard reveal" style="--accent:#0E9C6E">
-        <div class="bcard-thumb">
-          <img src="/assets/images/blog/blog-3-automations-every-local-business-needs.jpg" alt="Three glowing emerald automation gears stacked" loading="lazy" decoding="async">
-          <div class="bcard-ov">
-            <div class="bcard-stat">3</div>
-            <div class="bcard-lab">AUTOMATIONS BEFORE ANYTHING ELSE</div>
-          </div>
-        </div>
-        <div class="bcard-body">
-          <div class="bcard-meta">Automation · 7 min read</div>
-          <h3>3 automations every local business should set up first</h3>
-          <p>Most owners try to automate everything at once. Three matter more than the other twenty — and only one is "send a follow-up email." Build in this order.</p>
-          <span class="bcard-more">Read more →</span>
-        </div>
-      </a>
-          </div>
-        </section>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="blog-sec">
-  <div class="wrap">
-    <div class="article-cta reveal" style="--accent:#0E9C6E">
-      <div class="ck">Want help?</div>
-      <h3>Done reading. Ready to build.</h3>
-      <p>Get a free competitor snapshot — one of your rivals scored across 8 channels, in plain English. 48 hours, no card, no call.</p>
-      <a href="/pages/competitor-intel/#free-snapshot" class="btn btn-accent">Get your free snapshot<span class="ic">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <div class="brand"><img src="/assets/logos/logo-icon.png" alt=""><span>BARE BAYSIDE <b>LABS</b></span></div>
-        <p class="footer-desc">Marketing intelligence for local businesses. We run the tests, score your rivals, and hand you the evidence.</p>
-      </div>
-      <div><h5>Products</h5><ul>
-        <li><a href="/pages/products/competitor-intel-report/">Competitor Intelligence</a></li>
-        <li><a href="/pages/services/">Intelligence Reports</a></li>
-        <li><a href="/pages/services/">Marketing Systems</a></li>
-        <li><a href="/pages/services/">Strategy Sessions</a></li>
-      </ul></div>
-      <div><h5>Company</h5><ul>
-        <li><a href="/pages/about/">About</a></li>
-        <li><a href="/pages/results/">Results</a></li>
-        <li><a href="/pages/how-it-works/">How it works</a></li>
-        <li><a href="/pages/contact/">Contact</a></li>
-      </ul></div>
-      <div><h5>Resources</h5><ul>
-        <li><a href="/pages/blog/">Blog</a></li>
-        <li><a href="/strategy/">Free strategy tool</a></li>
-        <li><a href="/pages/faq/">FAQ</a></li>
-      </ul></div>
-    </div>
-    <div class="footer-bottom">
-      <div class="c">© 2026 Bare Bayside Labs. All rights reserved.</div>
-      <div class="c">Marketing systems that run without you.</div>
-    </div>
-  </div>
-</footer>
-
-<script>
-if(location.search.indexOf('still')>-1){
-  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
-}else{
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-}
-</script>
-<script>/* category swap-view */
-(function(){
-  var boxes=document.querySelector('.cat-boxes');
-  if(!boxes)return;
-  var groups=[].slice.call(document.querySelectorAll('.catgroup'));
-  var back=document.querySelector('.subback');
-  function open(id){
-    var hit=false;
-    groups.forEach(function(g){var on=g.id===id;g.classList.toggle('show',on);
-      if(on){hit=true;g.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});}});
-    if(!hit){return close();}
-    boxes.classList.add('hide');back.classList.add('show');window.scrollTo(0,0);
-  }
-  function close(){
-    groups.forEach(function(g){g.classList.remove('show')});
-    boxes.classList.remove('hide');back.classList.remove('show');
-    if(location.hash)history.replaceState(null,'',location.pathname);
-  }
-  boxes.querySelectorAll('.bcat').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();var id=a.getAttribute('href').slice(1);
-      history.replaceState(null,'','#'+id);open(id);});
-  });
-  if(back)back.addEventListener('click',function(e){e.preventDefault();close();});
-  if(location.hash)open(location.hash.slice(1));
-})();
-</script>
+<footer class="nlfoot" id="footer"><div class="fnav"><a href="/pages/services/">Services</a><a href="/pages/competitor-intel/">Free snapshot</a><a href="/pages/products/competitor-intel-report/">Competitor report</a><a href="/pages/products/full-lab-setup/">Full Lab Setup</a><a href="/pages/deliver/">Deliver</a><a href="/pages/case-studies/">Case studies</a><a href="/pages/blog/">Blog</a><a href="/pages/about/">About</a><a href="#contact">Contact</a><a href="https://account.barebaysidelabs.com/">Sign in</a></div><div class="fb"><span>© 2026 Bare Bayside Labs. All rights reserved.</span><span>Marketing systems that run without you.</span></div></footer>
+<script>const nav=document.querySelector('.nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});</script>
 <div data-bbl-chat data-site="bbl" data-endpoint="https://siteagent-7006497428.development.catalystserverless.com.au/server/site_agent/"></div>
 <script src="/js/bbl-chat.js?v=1" defer></script>
-</body>
-</html>
+<script src="/js/bbl-contact.js" defer></script>
+<script src="/js/bbl-nav.js?v=2" defer></script>
+</body></html>
