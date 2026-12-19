@@ -43,14 +43,20 @@
     document.body.appendChild(box);
     var form = box.querySelector('form'), status = box.querySelector('.st'), btn = box.querySelector('button.go'), openedAt = 0;
     function say(t, ok) { status.textContent = t; status.style.display = 'block'; status.style.color = ok ? '#34D399' : '#F87171'; }
-    function open(e) { if (e) e.preventDefault(); openedAt = Date.now(); box.classList.add('open'); document.body.style.overflow = 'hidden';
+    var h2 = box.querySelector('h2'), sub = box.querySelector('.s'), msg = box.querySelector('#bblc-m');
+    /* data-topic (e.g. the Full Lab Setup's Book a call, 2026-12-19): the same form, titled for a call, the message started */
+    function open(e, topic) { if (e) e.preventDefault(); openedAt = Date.now();
+      if (topic) { h2.textContent = 'Book a call'; sub.textContent = 'About the ' + topic + '. Tell us a little about your business and a good time to call. We reply within 24 hours.';
+        if (!msg.value.trim()) msg.value = "I'd like to book a call about the " + topic + '.'; }
+      else { h2.textContent = 'Send us a message'; sub.textContent = 'A question, or a product you want to talk about. We reply within 24 hours.'; }
+      box.classList.add('open'); document.body.style.overflow = 'hidden';
       setTimeout(function () { box.querySelector('#bblc-n').focus(); }, 50); }
     function close() { box.classList.remove('open'); document.body.style.overflow = ''; }
     box.querySelectorAll('[data-x]').forEach(function (b) { b.addEventListener('click', close); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href$="#contact"],[data-contact]');
-      if (a) open(e);
+      if (a) open(e, a.getAttribute('data-topic'));
     });
     if (location.hash === '#contact') open();
     form.addEventListener('submit', function (e) {
