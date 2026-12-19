@@ -17,8 +17,8 @@
   var SITE = host.getAttribute('data-site') || 'bbl';
   var ENDPOINT = host.getAttribute('data-endpoint');
   var LEADS = host.getAttribute('data-lead-endpoint') || 'https://bbl-pipeline-7006497428.catalystserverless.com.au/server/bbl_lead_capture/';
-  var BUTTON_IMG = host.getAttribute('data-button-img') || '/assets/images/chat/bbl-mascot-button.webp';
-  var FULL_IMG = host.getAttribute('data-full-img') || '/assets/images/chat/bbl-mascot-full.webp';
+  var BUTTON_IMG = host.getAttribute('data-button-img') || '/assets/images/chat/bbl-microscope-button.webp';
+  var FULL_IMG = host.getAttribute('data-full-img') || '/assets/images/chat/bbl-microscope-full.webp';
   var NAME = host.getAttribute('data-name') || 'Ask the lab';
   var GREETING = host.getAttribute('data-greeting') ||
     "Hi, I'm the Bare Bayside Labs assistant (an AI). Ask me anything about our reports, prices or how it works.";
@@ -36,8 +36,11 @@
   var leadSent = get('sessionStorage', 'bbl_chat_lead_' + SITE) === '1';
 
   var css = '' +
-    '.bbc-btn{position:fixed;left:16px;bottom:16px;z-index:59;width:64px;height:64px;border-radius:50%;border:2px solid rgba(167,139,250,.7);padding:0;cursor:pointer;' +
-      'background:#080c14 url(' + BUTTON_IMG + ') center/cover no-repeat;box-shadow:0 10px 30px rgba(14,22,38,.35),0 0 0 6px rgba(167,139,250,.15);transition:transform .2s}' +
+    '.bbc-btn{position:fixed;left:16px;bottom:16px;z-index:59;width:64px;height:64px;border-radius:50%;border:2px solid rgba(52,211,153,.75);padding:0;cursor:pointer;animation:bbcGlow 3.6s ease-in-out infinite;' +
+      'background:#080c14 url(' + BUTTON_IMG + ') center/cover no-repeat;box-shadow:0 10px 30px rgba(14,22,38,.35),0 0 0 6px rgba(52,211,153,.14);transition:transform .2s}' +
+    /* the microscope from the Discover page (Edward 2026-12-19), its green glow breathing slowly */
+    '@keyframes bbcGlow{0%,100%{box-shadow:0 10px 30px rgba(14,22,38,.35),0 0 0 6px rgba(52,211,153,.12),0 0 18px rgba(52,211,153,.18)}50%{box-shadow:0 10px 30px rgba(14,22,38,.35),0 0 0 6px rgba(52,211,153,.2),0 0 30px rgba(52,211,153,.4)}}' +
+    '@media (prefers-reduced-motion:reduce){.bbc-btn{animation:none}}' +
     '.bbc-btn:hover{transform:scale(1.06)}' +
     '.bbc-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}' +
     '.bbc-hint{position:fixed;left:90px;bottom:28px;z-index:59;background:#fff;color:#111;border-radius:14px;padding:9px 13px;font:600 14px "Plus Jakarta Sans",sans-serif;' +
@@ -46,7 +49,7 @@
     '.bbc-panel{position:fixed;left:16px;bottom:16px;z-index:61;width:min(380px,calc(100vw - 32px));height:min(580px,calc(100vh - 32px));display:flex;flex-direction:column;' +
       'background:#fff;color:#111;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(14,22,38,.32);font:15px/1.5 "Plus Jakarta Sans",sans-serif}' +
     '.bbc-head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#080c14;color:#fff}' +
-    '.bbc-head img{width:44px;height:52px;object-fit:contain}' +
+    '.bbc-head img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid rgba(52,211,153,.5)}' +
     '.bbc-head b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em;text-transform:uppercase;line-height:1}' +
     '.bbc-head small{display:block;color:rgba(255,255,255,.65);font-size:12px}' +
     '.bbc-x{margin-left:auto;background:rgba(255,255,255,.12);border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:20px;cursor:pointer}' +
@@ -65,6 +68,22 @@
     '.bbc-form button{background:#080c14;color:#fff;border:0;border-radius:10px;padding:0 14px;font-weight:700;cursor:pointer}' +
     '.bbc-form button:disabled{opacity:.5;cursor:default}' +
     '.bbc-note{font-size:11px;color:#777;padding:0 12px 8px;background:#fff}' +
+    /* the window in the site's dark look (2026-12-19) */
+    '.bbc-panel{background:#0a1220;color:#E8EEF6;border:1px solid rgba(52,211,153,.35);box-shadow:0 30px 80px rgba(0,0,0,.55);font-family:"Red Hat Text","Plus Jakarta Sans",sans-serif}' +
+    '.bbc-head{background:#05070c;border-bottom:1px solid rgba(255,255,255,.08)}' +
+    '.bbc-head b{font-family:"BBL Display","Red Hat Display",sans-serif;font-weight:500;font-size:22px;letter-spacing:-.01em;text-transform:none;color:#fff}' +
+    '.bbc-log{background:#0a1220}' +
+    '.bbc-m.a{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:#E8EEF6}' +
+    '.bbc-m.u{background:#FFB62D;color:#120C02}' +
+    '.bbc-m a{color:#34D399}.bbc-m.u a{color:#120C02}.bbc-m.typing{color:#A9B6C8}' +
+    '.bbc-lead{background:rgba(255,255,255,.04);border-color:rgba(52,211,153,.4)}' +
+    '.bbc-lead input,.bbc-form input{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16);color:#fff}' +
+    '.bbc-lead button{background:#FFB62D;color:#120C02}' +
+    '.bbc-form{background:#0a1220;border-top-color:rgba(255,255,255,.08)}' +
+    '.bbc-form input:focus{outline:none;border-color:#34D399}' +
+    '.bbc-form button{background:#FFB62D;color:#120C02}' +
+    '.bbc-note{background:#0a1220;color:#8a94a6}' +
+    '.bbc-hint{background:#0a1220;color:#E8EEF6;border:1px solid rgba(52,211,153,.4)}.bbc-hint:before{border-right-color:#0a1220}' +
     '@media (prefers-reduced-motion:reduce){.bbc-btn{transition:none}}';
   var style = document.createElement('style'); style.textContent = css; document.head.appendChild(style);
 
