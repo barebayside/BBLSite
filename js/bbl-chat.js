@@ -128,7 +128,8 @@
       '<b>Leave your details and the team will reply by email.</b>' +
       '<input name="full_name" autocomplete="name" placeholder="Your name" aria-label="Your name">' +
       '<input name="email" type="email" autocomplete="email" placeholder="Your email" aria-label="Your email">' +
-      '<button type="submit">Send to the team</button><span class="s" role="status" aria-live="polite"></span>';
+      '<button type="submit">Send to the team</button><span class="s" role="status" aria-live="polite"></span>' +
+      '<small style="display:block;flex-basis:100%;font-size:12px;line-height:1.4;opacity:.75;margin:8px 0 0">We use your details as our <a href="/pages/privacy/" style="color:inherit;text-decoration:underline">privacy page</a> explains.</small>';
     log.appendChild(f); log.scrollTop = log.scrollHeight;
     var status = f.querySelector('.s');
     f.addEventListener('submit', function (e) {

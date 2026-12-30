@@ -86,6 +86,7 @@
         '<input type="email" name="email" autocomplete="email" required placeholder="' + (popup ? 'Your email' : 'you@business.com') + '" aria-label="Email">' +
         '<button type="submit" class="btn ' + (popup ? 'btn-light' : 'btn-primary') + '"></button>' +
         '<p class="s" role="status" aria-live="polite"></p>' +
+        '<p style="flex-basis:100%;width:100%;font-size:12px;line-height:1.4;opacity:.75;margin:8px 0 0">We use your details as our <a href="/pages/privacy/" style="color:inherit;text-decoration:underline">privacy page</a> explains.</p>' +
       '</form></div>';
     box.querySelector('h4').textContent = heading;
     box.querySelector('p.t').textContent = text;

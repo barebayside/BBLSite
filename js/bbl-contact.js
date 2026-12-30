@@ -37,6 +37,7 @@
     '<label for="bblc-t">Business type</label><input id="bblc-t" type="text" name="service_type" placeholder="e.g. Plumber, Physio, Restaurant">' +
     '<label for="bblc-m">What do you need help with?</label><textarea id="bblc-m" name="message" required rows="4"></textarea>' +
     '<button class="go" type="submit">Send my message</button><p class="st" role="status"></p>' +
+    '<p style="font-size:12px;line-height:1.4;opacity:.75;margin:8px 0 0;color:#A9B6C8">We use your details as our <a href="/pages/privacy/" style="color:inherit;text-decoration:underline">privacy page</a> explains.</p>' +
     '<p class="alt">After the free competitor snapshot? <a href="/pages/competitor-intel/#snapshot">Start here instead</a>.</p></form></div>';
 
   function mount() {
